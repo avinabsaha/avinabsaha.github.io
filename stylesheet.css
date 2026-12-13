@@ -362,13 +362,6 @@ img {
   margin: 0 0 16px;
 }
 
-.bio-prose p:first-child {
-  font-size: 1.2rem;
-  line-height: 1.58;
-  color: var(--ink);
-  margin-bottom: 20px;
-}
-
 .bio-prose p:last-child {
   margin-bottom: 0;
 }
