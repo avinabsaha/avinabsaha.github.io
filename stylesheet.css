@@ -141,12 +141,13 @@ img {
    Swiss Split Architecture — Sticky Left Dossier + Borderless Right Monograph
    ========================================================================== */
 .page-shell {
-  max-width: 1180px;
+  max-width: 1480px;
+  width: 100%;
   margin: 0 auto;
-  padding: 64px 44px 88px;
+  padding: 64px clamp(28px, 4vw, 64px) 88px;
   display: grid;
-  grid-template-columns: 256px minmax(0, 1fr);
-  gap: 72px;
+  grid-template-columns: 264px minmax(0, 1fr);
+  gap: clamp(48px, 5vw, 80px);
   align-items: start;
 }
 
@@ -353,7 +354,7 @@ img {
 
 /* Bio Essay */
 .bio-prose {
-  max-width: 64ch;
+  max-width: none;
   color: var(--ink-2);
 }
 
@@ -362,7 +363,7 @@ img {
 }
 
 .bio-prose p:first-child {
-  font-size: 1.18rem;
+  font-size: 1.2rem;
   line-height: 1.58;
   color: var(--ink);
   margin-bottom: 20px;
@@ -393,7 +394,7 @@ img {
   margin-top: 24px;
   padding-top: 16px;
   border-top: 1px solid var(--line);
-  font-size: 0.9rem;
+  font-size: 0.92rem;
   color: var(--ink-2);
 }
 
@@ -416,9 +417,10 @@ img {
    Experience & Highlights — Borderless Typographic Ledgers
    ========================================================================== */
 .exp-news-grid {
-  display: flex;
-  flex-direction: column;
-  gap: 50px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: 48px 52px;
+  align-items: start;
 }
 
 .sub-heading {
@@ -598,8 +600,8 @@ img {
 
 .pub-card {
   display: grid;
-  grid-template-columns: 308px minmax(0, 1fr);
-  gap: 32px;
+  grid-template-columns: clamp(308px, 34%, 388px) minmax(0, 1fr);
+  gap: 36px;
   padding: 28px 0;
   border-bottom: 1px solid var(--line);
   align-items: center;
@@ -1116,9 +1118,10 @@ img {
    Footer Colophon
    ========================================================================== */
 .site-footer {
-  max-width: 1180px;
+  max-width: 1480px;
+  width: 100%;
   margin: 0 auto;
-  padding: 24px 44px 56px;
+  padding: 24px clamp(28px, 4vw, 64px) 56px;
   border-top: 1px solid var(--line);
   font-size: 0.86rem;
   color: var(--ink-3);
@@ -1161,6 +1164,13 @@ img {
 /* ==========================================================================
    Responsive Design
    ========================================================================== */
+@media (max-width: 1180px) {
+  .exp-news-grid {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+}
+
 @media (max-width: 940px) {
   .page-shell {
     grid-template-columns: 1fr;
