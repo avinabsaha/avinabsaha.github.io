@@ -1,523 +1,1381 @@
-<!DOCTYPE HTML>
-<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-	
-  <title>Avinab Saha</title>
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Avinab Saha — Senior Research Scientist, Google Research</title>
   <meta name="author" content="Avinab Saha">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" type="text/css" href="stylesheet.css">
-	<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌐</text></svg>">
+  <meta name="description" content="Avinab Saha, Ph.D. is a Senior Research Scientist at Google Research working on post-training for image and video foundation models and LLMs, as well as reward models and perceptual evaluation methods for visual quality in generative foundation models.">
+
+  <!-- Fallback LaTeX-style webfont while self-hosted Computer Modern loads -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=STIX+Two+Text:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="stylesheet.css?v=8">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%237b3f23%22/><text x=%2250%22 y=%2268%22 font-family=%22Georgia,serif%22 font-size=%2254%22 font-weight=%22600%22 fill=%22%23f6f2ea%22 text-anchor=%22middle%22>AS</text></svg>">
+
+  <script>
+    (function() {
+      try {
+        var saved = localStorage.getItem('avinab-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
 </head>
+<body id="top">
 
-	
-<body>
-	
-  <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-    <tr style="padding:0px">
-      <td style="padding:0px">
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <tr style="padding:0px">
-            <td style="padding:2.5%;width:63%;vertical-align:middle">
-              <p style="text-align:center">
-                <name>Avinab Saha</name>
-              </p>
-              <p>
-                I am Research Scientist at <a href="https://research.google/">Google Research</a>, developing reward models and evaluation methods for visual quality in generative multimodal image and video foundation models.</p>
-              <p>
-                I recently graduated with a Ph.D. from the <a href="https://live.ece.utexas.edu/">Laboratory of Image and Video Engineering</a>, at <a href="https://www.utexas.edu/">The University of Texas at Austin</a>, where I was fortunate to be advised by <a href="https://www.ece.utexas.edu/people/faculty/alan-bovik">Prof. Al Bovik</a>.
-                During my Ph.D., I focused on Perceptual Image and Video Quality Assessment, with a particular emphasis on emerging technologies such as cloud gaming and virtual reality applications. </p>
-              <p>
-                Previously, I was a Research Engineer at <a href="https://research.samsung.com/">Samsung Research</a> where I worked on the development of cutting-edge, AI-driven, low-complexity real-time algorithms for image and video enhancement applications that were commercialized in Samsung Galaxy Mobile Phones and 8K Televisions.
-                Prior to that in 2019, I received my Bachelor's degree in Electronics and Electrical Communications Engineering from <a href="https://www.iitkgp.ac.in/">IIT Kharagpur</a>, where I worked at the <a href="https://cse.iitkgp.ac.in/?researchlabs.html">Visual Information Processing Lab</a> with <a href="http://www.facweb.iitkgp.ac.in/~jay/">Prof. Jayanta Mukhopadhyay</a> on accelerating Deep Learning models.
-              <p></p>
-	      </p>
-              <p style="text-align:center">
-                <a href="mailto:avinab.saha@utexas.edu">Email</a> &nbsp/&nbsp
-                <a href="https://scholar.google.com/citations?user=tlp7uQEAAAAJ&hl=en">Google Scholar</a> &nbsp/&nbsp 
-                <a href="https://github.com/avinabsaha/">GitHub</a> &nbsp/&nbsp
-                <a href="https://twitter.com/avinab_saha">Twitter(X)</a> &nbsp/&nbsp
-                <a href="https://www.linkedin.com/in/avinab-saha/">LinkedIn</a> &nbsp/&nbsp
-                <a href="https://www.instagram.com/avinab19/">Instagram</a>
-              </p>
-            </td>
-            <td style="padding:2.5%;width:40%;max-width:40%">
-              <img src="images/avinab_profile-modified.png" style="width:100%;max-width:100%" alt="profile photo">
-            </td>
-          </tr>
-		
-	</tbody>
-        </table>
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr>
-            <td style="padding:20px;width:100%;vertical-align:middle">
-              <heading>News</heading>
-              <p>
-                <ul>
-                  <li style="list-style-position:inside;margin:0;padding:0;text-align:left;">05/2025: Transitioned to a full-time Research Scientist role at <a href="https://research.google">Google Research.</a> </li>
-                  <li style="list-style-position:inside;margin:0;padding:0;text-align:left;">04/2025: Ph.D. dissertation successfully defended. Officially Dr. Saha! </li>
-                  <li style="list-style-position:inside;margin:0;padding:0;text-align:left;">04/2025: <a href="https://camps.aptaracorp.com/ACM_PMS/PMS/ACM/SIGGRAPHCONFERENCEPAPERS25/64/1c2393e6-1a26-11f0-ada9-16bb50361d1f/OUT/siggraphconferencepapers25-64.html"> Paper</a> accepted in SIGGRAPH 2025. See you in Vancouver! </li>
-                  <li style="list-style-position:inside;margin:0;padding:0;text-align:left;">03/2025: <a href="https://arxiv.org/abs/2501.06481"> Paper</a> accepted in CVPR 2025. </li>
-                  <li style="list-style-position:inside;margin:0;padding:0;text-align:left;">11/2024: Passed PhD Progress Review! </li>
-                  <li style="list-style-position:inside;margin:0;padding:0;text-align:left;">08/2024: <a href="https://arxiv.org/abs/2408.07041">Journal Paper</a> accepted in <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=83">IEEE Transactions on Image Processing</a>.</li>
-                  <li style="list-style-position:inside;margin:0;padding:0;text-align:left;">05/2024: Joined <a href="https://research.google">Google Research</a> as Research Intern in <a href="https://research.google/teams/athena/">Athena Team!</a> </li>
-                  <li style="list-style-position:inside;margin:0;padding:0;text-align:left;">04/2024: <a href="https://arxiv.org/pdf/2404.09067">Paper</a> accepted in <a href="https://xai4cv.github.io/workshop_cvpr24">3rd Explainable AI for Computer Vision (XAI4CV) Workshop, CVPR 2024.</a></li>
-                  <!-- <li style="list-style-position:inside;margin:0;padding:0;text-align:left;">11/2023: <a href="https://arxiv.org/abs/2311.11059">Paper</a> accepted in <a href="https://wacv2024-workshop-quality-iva.github.io/workshop-quality-iva/index.html">3rd Workshop on Image/Video/Audio Quality in CV and Gen AI, WACV 2024.</a></li>-->
-                  <!-- <li style="list-style-position:inside;margin:0;padding:0;text-align:left;">09/2023: Guest Lecturer for ECE 371Q : Digital Image Processing, UT Austin, Fall 2023.</li>-->
-                  <!-- <li style="list-style-position:inside;margin:0;padding:0;text-align:left;">08/2023: Serving Assistant Director, <a href="https://live.ece.utexas.edu/">LIVE</a> for 2023-24 academic year.</li></li>-->
-                  <!-- <li style="list-style-position:inside;margin:0;padding:0;text-align:left;">06/2023: Invited <a href="https://www.frontiersin.org/articles/10.3389/frsip.2023.1193523/full">Paper</a> on Video Quality Assessment is now available online! </li>-->
-                  <!-- <li style="list-style-position:inside;margin:0;padding:0;text-align:left;">06/2023: Invited Talk on Video Quality Assessment for Cloud Gaming at <a href="https://vqeg.org/vqeg-home/">VQEG, Spring Meeting </a>. </li>-->
-                  <!-- <li style="list-style-position:inside;margin:0;padding:0;text-align:left;">06/2023: <a href="https://arxiv.org/abs/2304.00451">Paper</a> accepted in <a href="https://openaccess.thecvf.com/CVPR2023">CVPR 2023</a>.</li>-->
-                  <!-- <li style="list-style-position:inside;margin:0;padding:0;text-align:left;">05/2023: <a href="https://arxiv.org/abs/2305.17260">Journal Paper</a> accepted in <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=83">IEEE Transactions on Image Processing</a>.</li></li>-->
-                  <!-- <li style="list-style-position:inside;margin:0;padding:0;text-align:left;">03/2023: <a href="https://arxiv.org/abs/2305.02422">Short Journal Paper </a> accepted in <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=97">IEEE Signal Processing Letters</a>.</li></li>-->
-                  <!-- <li style="list-style-position:inside;margin:0;padding:0;text-align:left;">05/2022: Joined <a href="https://www.apple.com/">Apple, Cupertino</a> as PhD Research Intern in Display & Color Technologies team for Summer '22.</li></li>-->
-                  <!--  <li style="list-style-position:inside;margin:0;padding:0;text-align:left;">01/2021: Started MS-PhD joint program at <a href="https://www.live.ece.utexas.edu/">LIVE</a>, <a href="https://www.ece.utexas.edu/">ECE, UT Austin</a>.</li>-->
-                </ul>
-              </p>
-            </td>
-          </tr>
-		
-	  
-        </tbody></table>
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr>
-            <td style="padding:20px;width:100%;vertical-align:middle">
-              <heading>Research & Development Experience</heading>
-              <p>
-                <ul>
-                  <li style="list-style-position:inside;margin:0;padding:0;text-align:left;">05/2025 - Present : Research Scientist, <a href="https://research.google/">Google Research, Mountain View</a>.</li>
-                  <li style="list-style-position:inside;margin:0;padding:0;text-align:left;">05/2024 - 04/2025 : Research Intern/Student Researcher, <a href="https://research.google/">Google Research, Mountain View</a>.</li>
-                  <li style="list-style-position:inside;margin:0;padding:0;text-align:left;">05/2022 - 08/2022 : PhD Research Intern, <a href="https://www.apple.com/">Apple, Cupertino</a> in Display & Color Technologies Team.</li>
-                  <li style="list-style-position:inside;margin:0;padding:0;text-align:left;">06/2019 - 01/2021 : Research Engineer, <a href="https://research.samsung.com/">Samsung Research</a> in AI Visual Processing Lab. </li>
-                  <li style="list-style-position:inside;margin:0;padding:0;text-align:left;">05/2018 - 08/2018 : Research Intern, <a href="https://research.samsung.com/">Samsung Research</a> in AI Visual Processing Lab. </li>
-                  </ul>
-              </p>
-            </td>
-          </tr>
-		
-        </tbody></table>
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <tr>
-            <!-- <td style="padding:20px;width:100%;vertical-align:middle"> -->
-            <td style="padding:0px 0px 0px 20px;width:100%;vertical-align:middle; margin-bottom: 0;">
-            <heading>Research Ongoing/Under Review</heading>
-          </td>
-          </tr>
-        </tbody></table>
+  <div class="page-shell">
+    <!-- Sticky Left Identity Rail -->
+    <aside class="left-rail">
+      <div class="rail-top-row">
+        <div class="rail-portrait">
+          <img src="images/avinab_profile-modified.png" alt="Portrait of Dr. Avinab Saha" width="120" height="120">
+        </div>
+        <button type="button" class="theme-toggle" id="theme-toggle-btn" aria-label="Toggle color theme" title="Toggle light/dark theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+      </div>
 
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+      <div>
+        <h1 class="rail-name">Avinab Saha</h1>
+        <p class="rail-sub">Senior Research Scientist<br>Google Research</p>
+      </div>
 
-          
+      <nav class="rail-nav" aria-label="Primary navigation">
+        <a href="#about" id="nav-about" class="active">About</a>
+        <a href="#experience" id="nav-experience">Experience &amp; News</a>
+        <a href="#publications" id="nav-publications">Publications</a>
+        <a href="#talks" id="nav-talks">Talks &amp; Service</a>
+      </nav>
 
-          <tr onmouseout="hologram_stop()" onmouseover="hologram_start()">
-             <td style="padding:20px;width:25%;vertical-align:middle">  
-               <div class="one">
-                 <div class="two" id='hologram_image'>
-                   <img src='images/hologram_1.png' width="160"></div>   
-                 <img src='images/hologram_2.png' width="160">
-               </div>
-               <script type="text/javascript">
-                 function hologram_start() {
-                   document.getElementById('hologram_image').style.opacity = "1";
-                 }
- 
-                 function hologram_stop() {
-                   document.getElementById('hologram_image').style.opacity = "0";
-                 }
-                 hologram_stop()
-               </script>
-             </td>
-             <td style="padding:20px;width:75%;vertical-align:middle">  <!--width="75%" valign="middle" padding="20px"-->
-               <a href="https://avinabsaha.github.io">
-                 <papertitle>HoloQA: Full Reference Video Quality Assessor of Rendered Human Avatars in Virtual Reality</papertitle>
-               </a>
+      <div class="rail-socials">
+        <a href="mailto:avinab.saha@utexas.edu" id="link-email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              Email
+            </a>
+            <a href="https://scholar.google.com/citations?user=tlp7uQEAAAAJ&hl=en" target="_blank" rel="noopener" id="link-scholar">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              Google Scholar
+            </a>
+            <a href="https://github.com/avinabsaha/" target="_blank" rel="noopener" id="link-github">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+              GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/avinab-saha/" target="_blank" rel="noopener" id="link-linkedin">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              LinkedIn
+            </a>
+            <a href="https://x.com/avinab_saha" target="_blank" rel="noopener" id="link-twitter">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l11.733 16h4.267l-11.733 -16z"/><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"/></svg>
+              X
+            </a>
+            <a href="https://www.instagram.com/avinab19/" target="_blank" rel="noopener" id="link-instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+              Instagram
+            </a>
+      </div>
+    </aside>
 
-               <br>
-               <em>Subjective and Objective Quality Assessment of 3D Rendered Human Avatars. </em> 
-               <br>Under revision (accepted with minor revisions) at IEEE Transactions on Image Processing,
-         </td>
-           </tr>
-
-          </tbody></table>
-
-
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <tr>
-            <!-- <td style="padding:20px;width:100%;vertical-align:middle"> -->
-            <td style="padding:0px 0px 0px 20px;width:100%;vertical-align:middle; margin-bottom: 0;">
-            <heading>Peer Reviewed Research Articles</heading>
-          </td>
-          </tr>
-        </tbody></table>
-
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-
-          <tr onmouseout="avatar_stop()" onmouseover="avatar_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">  
-              <div class="one">
-                <div class="two" id='avatar_image'>
-                  <img src='images/face_avatar_2.png' width="160"></div>   
-                <img src='images/face_avatar_1.png' width="160">
-              </div>
-              <script type="text/javascript">
-                function avatar_start() {
-                  document.getElementById('avatar_image').style.opacity = "1";
-                }
-
-                function avatar_stop() {
-                  document.getElementById('avatar_image').style.opacity = "0";
-                }
-                avatar_stop()
-              </script>
-            </td>
-            <td style="padding:20px;width:75%;vertical-align:middle">  <!--width="75%" valign="middle" padding="20px"-->
-              <a href="https://avinabsaha.github.io">
-                <papertitle>FaceExpressions-70k: A Dataset of Perceived Expression Differences</papertitle>
-              </a>
-              <br><strong>Avinab Saha</strong>, Yu-Chih Chen, Christian Häne, Jean-Charles Bazin, Ioannis Katsavounidis, Alexandre Chapiro, Alan C. Bovik
-              <br>
-              <em>ACM Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques (SIGGRAPH)</em> 2025
-              <br>
-              <a href="https://camps.aptaracorp.com/ACM_PMS/PMS/ACM/SIGGRAPHCONFERENCEPAPERS25/64/1c2393e6-1a26-11f0-ada9-16bb50361d1f/OUT/siggraphconferencepapers25-64.html">html</a> / <a href="https://dl.acm.org/doi/pdf/10.1145/3721238.3730653">paper</a> / <a href="https://avinabsaha.github.io/face-expressions-70k/">project page</a> / <a href="https://github.com/avinabsaha/face-expressions-70k">database</a> / <a href="https://youtu.be/PSSDaqYTyKY">video</a> 
-
-        </td>
-          </tr>
-
-          <tr onmouseout="fnf_stop()" onmouseover="fnf_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">  
-              <div class="one">
-                <div class="two" id='fnf_image'>
-                  <img src='images/fnf2.png' width="160"></div>   
-                <img src='images/fnf1.png' width="160">
-              </div>
-              <script type="text/javascript">
-                function fnf_start() {
-                  document.getElementById('fnf_image').style.opacity = "1";
-                }
-
-                function fnf_stop() {
-                  document.getElementById('fnf_image').style.opacity = "0";
-                }
-                fnf_stop()
-              </script>
-            </td>
-            <td style="padding:20px;width:75%;vertical-align:middle">  <!--width="75%" valign="middle" padding="20px"-->
-              <a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Xing_Focus-N-Fix_Region-Aware_Fine-Tuning_for_Text-to-Image_Generation_CVPR_2025_paper.pdf">
-                <papertitle>Focus-N-Fix: Region-Aware Fine-Tuning for Text-to-Image Generation</papertitle>
-              </a>
-              <br>Xiaoying Xing*, <strong>Avinab Saha*</strong>, Junfeng He*, Susan Hao, Paul Vicol, Moonkyung Ryu, Gang Li, Sahil Singla, Sarah Young, Yinxiao Li, Feng Yang, Deepak Ramachandran
-              <br>
-              <em>IEEE/CVF Computer Vision and Pattern Recognition (CVPR) </em> 2025
-              <br>
-              <a href="https://arxiv.org/pdf/2501.06481">arxiv</a> / <a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Xing_Focus-N-Fix_Region-Aware_Fine-Tuning_for_Text-to-Image_Generation_CVPR_2025_paper.pdf">paper</a> / <a href="https://youtu.be/z-wRQT2B3r4">video</a> 
-
-        </td>
-          </tr>
-
-
-          <tr onmouseout="hologramdb_stop()" onmouseover="hologramdb_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">  
-              <div class="one">
-                <div class="two" id='hologramdb_image'>
-                  <img src='images/hologram_1.png' width="160"></div>   
-                <img src='images/hologram_2.png' width="160">
-              </div>
-              <script type="text/javascript">
-                function hologramdb_start() {
-                  document.getElementById('hologramdb_image').style.opacity = "1";
-                }
-
-                function hologramdb_stop() {
-                  document.getElementById('hologramdb_image').style.opacity = "0";
-                }
-                hologram_stop()
-              </script>
-            </td>
-            <td style="padding:20px;width:75%;vertical-align:middle">  <!--width="75%" valign="middle" padding="20px"-->
-              <a href="https://ieeexplore.ieee.org/abstract/document/10704572/">
-                <papertitle>Subjective and Objective Quality Assessment of Rendered Human Avatar Videos in Virtual Reality</papertitle>
-              </a>
-              <br>
-              Yu-Chih Chen, <strong>Avinab Saha</strong>, Alexandre Chapiro, Christian Häne, Jean-Charles Bazin, Bo Qiu, Stefano Zanetti, Ioannis Katsavounidis, Alan C. Bovik
-              <br>
-              <em>IEEE Transactions on Image Processing (TIP)</em> 2024
-              <br>
-        <a href="https://arxiv.org/abs/2408.07041">arxiv</a> / <a href="https://live.ece.utexas.edu/research/LIVE-Meta-rendered-human-avatar/index.html">project page</a> / <a href="https://forms.gle/HwoXbkLWQUerADM38">database request link</a>
-          </tr>
-
-          <tr onmouseout="xai_stop()" onmouseover="xai_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">  
-              <div class="one">
-                <div class="two" id='xai_image'>
-                  <img src='images/xai_1.png' width="160"></div>   
-                <img src='images/xai_2.png' width="160">
-              </div>
-              <script type="text/javascript">
-                function xai_start() {
-                  document.getElementById('xai_image').style.opacity = "1";
-                }
-
-                function xai_stop() {
-                  document.getElementById('xai_image').style.opacity = "0";
-                }
-                xai_stop()
-              </script>
-            </td>
-            <td style="padding:20px;width:75%;vertical-align:middle">  <!--width="75%" valign="middle" padding="20px"-->
-              <a href="https://arxiv.org/abs/2404.09067">
-                <papertitle>Exploring Explainability in Video Action Recognition</papertitle>
-              </a>
-              <br>
-              <strong>Avinab Saha*</strong>, Shashank Gupta*, Sravan Kumar Ankireddy*, Joydeep Ghosh
-              <br>
-              <em>3rd Explainable AI for Computer Vision (XAI4CV) Workshop, IEEE/CVF Computer Vision and Pattern Recognition (CVPR)</em> 2024
-              <br>
-        <a href="https://arxiv.org/abs/2404.09067">arxiv</a> / <a href="https://drive.google.com/file/d/1DkiegHwlJOU-ESersXNucU6Iv6b1B7Na/view?usp=drive_link">poster</a> / <a href="https://drive.google.com/file/d/1_h77qYKGJ74CPrZhAe5gQuEzpF91J2My/view?usp=drive_link">slides</a>
-          </tr>
-
-
-          <tr onmouseout="hidrovqa_stop()" onmouseover="hidrovqa_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">  
-              <div class="one">
-                <div class="two" id='hidrovqa_image'>
-                  <img src='images/hidrovqa_frames.png' width="160"></div>   
-                <img src='images/hidrovqa_pipeline.png' width="160">
-              </div>
-              <script type="text/javascript">
-                function hidrovqa_start() {
-                  document.getElementById('hidrovqa_image').style.opacity = "1";
-                }
-
-                function hidrovqa_stop() {
-                  document.getElementById('hidrovqa_image').style.opacity = "0";
-                }
-                hidrovqa_stop()
-              </script>
-            </td>
-            <td style="padding:20px;width:75%;vertical-align:middle">  <!--width="75%" valign="middle" padding="20px"-->
-              <a href="https://openaccess.thecvf.com/content/WACV2024W/VAQ/html/Saini_HIDRO-VQA_High_Dynamic_Range_Oracle_for_Video_Quality_Assessment_WACVW_2024_paper.html">
-                <papertitle>HIDRO-VQA: High Dynamic Range Oracle for Video Quality Assessment</papertitle>
-              </a>
-              <br>
-              Shreshth Saini*, <strong>Avinab Saha*</strong>, Alan C. Bovik
-              <br>
-              <em>3rd Workshop on Image/Video/Audio Quality in Computer Vision and Generative AI, IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) </em> 2024
-              <br>
-        <a href="https://arxiv.org/abs/2311.11059">arxiv</a> / <a href="https://github.com/avinabsaha/HIDRO-VQA">code</a> / <a href="https://drive.google.com/file/d/1oxkxcfGiN9auunh4MhNYAGcucfbG9emD/view?usp=sharing">slides</a>
-          </tr>
-
-          <tr onmouseout="reiqa_stop()" onmouseover="reiqa_start()">
-             <td style="padding:20px;width:25%;vertical-align:middle">  
-               <div class="one">
-                 <div class="two" id='reiqa_image'>
-                   <img src='images/reiqa_latents.png' width="160"></div>   
-                 <img src='images/reiqa_diagram.png' width="160">
-               </div>
-               <script type="text/javascript">
-                 function reiqa_start() {
-                   document.getElementById('reiqa_image').style.opacity = "1";
-                 }
- 
-                 function reiqa_stop() {
-                   document.getElementById('reiqa_image').style.opacity = "0";
-                 }
-                 reiqa_stop()
-               </script>
-             </td>
-             <td style="padding:20px;width:75%;vertical-align:middle">  <!--width="75%" valign="middle" padding="20px"-->
-               <a href="https://openaccess.thecvf.com/content/CVPR2023/html/Saha_Re-IQA_Unsupervised_Learning_for_Image_Quality_Assessment_in_the_Wild_CVPR_2023_paper.html">
-                 <papertitle>Re-IQA: Unsupervised Learning for Image Quality Assessment in the Wild</papertitle>
-               </a>
-               <br>
-               <strong>Avinab Saha*</strong>, Sandeep Mishra*, Alan C. Bovik
-               <br>
-               <em>IEEE/CVF Computer Vision and Pattern Recognition (CVPR) </em> 2023
-               <br>
-         <a href="https://arxiv.org/abs/2304.00451">arxiv</a> / <a href="https://github.com/avinabsaha/ReIQA">code</a> /<a href="https://www.youtube.com/watch?v=gHIAC-L3eFg"> video</a> / <a href="https://drive.google.com/file/d/1aIob7YE77hT_LEARGftYdw1nINOLzENo/view?usp=sharing">poster</a>/ <a href="https://drive.google.com/file/d/1ckDpkJaj7Hk0KBX3g_0Kfpw3CBvPnGFE/view?usp=sharing">slides</a>
-             </td>
-           </tr>
-
-           <tr onmouseout="gamingdb_stop()" onmouseover="gamingdb_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">  
-              <div class="one">
-                <div class="two" id='gamingdb_image'>
-                  <img src='images/gamingdb_mos.png' width="160"></div>   
-                <img src='images/gamingdb_scs.png' width="160">
-              </div>
-              <script type="text/javascript">
-                function gamingdb_start() {
-                  document.getElementById('gamingdb_image').style.opacity = "1";
-                }
-
-                function gamingdb_stop() {
-                  document.getElementById('gamingdb_image').style.opacity = "0";
-                }
-                gamingdb_stop()
-              </script>
-            </td>
-            <td style="padding:20px;width:75%;vertical-align:middle">  <!--width="75%" valign="middle" padding="20px"-->
-              <a href="https://ieeexplore.ieee.org/abstract/document/10144608">
-                <papertitle>Study of Subjective and Objective Quality Assessment of Mobile Cloud Gaming Videos</papertitle>
-              </a>
-              <br>
-              <strong>Avinab Saha</strong>, Yu-Chih Chen, Chase Davis, Bo Qiu, Xiaoming Wang, Rahul Gowda, Ioannis Katsavounidis, Alan C. Bovik
-              <br>
-              <em>IEEE Transactions on Image Processing (TIP)</em> 2023
-              <br>
-              <a href="https://arxiv.org/abs/2305.17260">arxiv</a> / <a href="https://live.ece.utexas.edu/research/LIVE-Meta-Mobile-Cloud-Gaming/index.html">project page</a> / <a href="https://docs.google.com/forms/d/e/1FAIpQLSfA6datdZ3NWSOekUxANspiU6caX-4UrzL11cA_1quubf_-JA/viewform">database request link</a> / <a href="https://drive.google.com/file/d/1JyLvTekif-q8R8f_90VoHcSPdLPzHH9M/view">slides</a>  
-            </td>
-          </tr>
-
-          <tr onmouseout="gamingalgo_stop()" onmouseover="gamingalgo_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">  
-              <div class="one">
-                <div class="two" id='gamingalgo_image'>
-                  <img src='images/gamingalgo_block.png' width="160"></div>   
-                <img src='images/gamingalgo_visual.png' width="160">
-              </div>
-              <script type="text/javascript">
-                function gamingalgo_start() {
-                  document.getElementById('gamingalgo_image').style.opacity = "1";
-                }
-
-                function gamingalgo_stop() {
-                  document.getElementById('gamingalgo_image').style.opacity = "0";
-                }
-                gamingalgo_stop()
-              </script>
-            </td>
-            <td style="padding:20px;width:75%;vertical-align:middle">  <!--width="75%" valign="middle" padding="20px"-->
-              <a href="https://ieeexplore.ieee.org/abstract/document/10065464">
-                <papertitle>GAMIVAL: Video Quality Prediction on Mobile Cloud Gaming Content </papertitle>
-              </a>
-              <br>
-              Yu-Chih Chen, <strong>Avinab Saha</strong>, Chase Davis, Bo Qiu, Xiaoming Wang, Rahul Gowda, Ioannis Katsavounidis, Alan C. Bovik
-              <br>
-              <em>IEEE Signal Processing Letters (SPL)</em> 2023
-              <br>
-              <a href="https://arxiv.org/abs/2305.02422">arxiv</a> / <a href="https://github.com/utlive/GAMIVAL">code</a> 
-            </td>
-          </tr>
-
-          <tr onmouseout="icip20_stop()" onmouseover="icip20_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">  
-              <div class="one">
-                <div class="two" id='icip20_image'>
-                  <img src='images/icip20_2.png' width="160"></div>   
-                <img src='images/icip20_1.png' width="160">
-              </div>
-              <script type="text/javascript">
-                function icip20_start() {
-                  document.getElementById('icip20_image').style.opacity = "1";
-                }
-
-                function icip20_stop() {
-                  document.getElementById('icip20_image').style.opacity = "0";
-                }
-                icip20_stop()
-              </script>
-            </td>
-            <td style="padding:20px;width:75%;vertical-align:middle">  <!--width="75%" valign="middle" padding="20px"-->
-              <a href="https://ieeexplore.ieee.org/abstract/document/9190672">
-                <papertitle>Knowledge Distillation Inspired Fine-tuning of Tucker Decomposed CNNs and Adversarial Robustness Analysis </papertitle>
-              </a>
-              <br>
-              Ranajoy Sadhukhan, <strong>Avinab Saha</strong>, Jayanta Mukhopadhyay, Amit Patra
-              <br>
-              <em>IEEE International Conference on Image Processing (ICIP)</em> 2020
-              <br>
-              <a href="https://ieeexplore.ieee.org/abstract/document/9190672">paper</a> / <a href="https://github.com/avinabsaha/KDTensorDecomp">code</a> 
-            </td>
-          </tr>
-
-          <tr onmouseout="icip19_stop()" onmouseover="icip19_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">  
-              <div class="one">
-                <div class="two" id='icip19_image'>
-                  <img src='images/icip19_2.png' width="160"></div>   
-                <img src='images/icip19_1.png' width="160">
-              </div>
-              <script type="text/javascript">
-                function icip19_start() {
-                  document.getElementById('icip19_image').style.opacity = "1";
-                }
-
-                function icip19_stop() {
-                  document.getElementById('icip19_image').style.opacity = "0";
-                }
-                icip19_stop()
-              </script>
-            </td>
-            <td style="padding:20px;width:75%;vertical-align:middle">  <!--width="75%" valign="middle" padding="20px"-->
-              <a href="https://ieeexplore.ieee.org/abstract/document/8803547">
-                <papertitle>Fitness Based Layer Rank Selection Algorithm for Accelerating CNNs by CANDECOMP/PARAFAC (CP) Decompositions </papertitle>
-              </a>
-              <br>
-              <strong>Avinab Saha</strong>, K Sai Ram, Jayanta Mukhopadhyay, Partha Pratim Das, Amit Patra
-              <br>
-              <em>IEEE International Conference on Image Processing (ICIP)</em> 2019
-              <br>
-              <a href="https://ieeexplore.ieee.org/abstract/document/8803547">paper</a>  
-            </td>
-          </tr>
-
-
-
-        </tbody></table>
-
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <tr>
-          <td style="padding:20px;width:100%;vertical-align:middle">
-            <heading>Demos & Invited Talks/ Papers</heading>
-            <p>
-              <ul>
-                <li style="list-style-position:inside;margin:0;padding:0;text-align:left;">[Talk] On <a href="https://dl.acm.org/doi/10.1145/3721238.3730653">SIGGRAPH '25 Paper</a> FaceExpressions-70k, <a href="https://vqeg.org/vqeg-home/">VQEG, Spring Meeting</a>, May 2025 [<a href="https://youtu.be/074-TLwTMc8?t=48">Video</a>]</li>
-                <li style="list-style-position:inside;margin:0;padding:0;text-align:left;">[Talk] Guest Lecturer for ECE 371Q : Digital Image Processing, UT Austin, Fall 2023.</li>
-                <li style="list-style-position:inside;margin:0;padding:0;text-align:left;">[Paper] Perceptual Video Quality Assessment: The Journey Continues!, <a href="https://www.frontiersin.org/articles/10.3389/frsip.2023.1193523/full">Frontiers in Signal Processing</a>, June 2023</li>
-                <li style="list-style-position:inside;margin:0;padding:0;text-align:left;">[Talk] Video Quality Assessment of Mobile Cloud Gaming Videos, <a href="https://vqeg.org/vqeg-home/">VQEG, Spring Meeting</a>, June 2023 [<a href="https://drive.google.com/file/d/1JyLvTekif-q8R8f_90VoHcSPdLPzHH9M/view">Slides</a>] </li>
-                <li style="list-style-position:inside;margin:0;padding:0;text-align:left;">[Demo] 3D Human Avatars in Virtual Reality, <a href="http://6g-ut.org">6G@UT Forum, UT Austin</a>, March 2023 [<a href="https://thedailytexan.com/2023/03/30/cockrell-school-of-engineering-hosts-6gut-forum/">Media</a>] </li>
-              </ul>
+    <!-- Borderless Flowing Right Monograph -->
+    <main class="content-flow">
+      <!-- About -->
+      <section class="section-block" id="about">
+        <div class="bio-prose">
+          <p>
+              I am a Senior Research Scientist at <a href="https://research.google/" target="_blank" rel="noopener">Google Research</a>, working on post-training image and video foundation models and large language models (LLMs). I also work on reward models and perceptual evaluation methods for visual quality in generative image and video foundation models.
             </p>
-          </td>
-        </tr>
-  
-  
-      </tbody></table>
-
-
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <tr>
-          <td style="padding:20px;width:100%;vertical-align:middle">
-            <heading>Community Involvement</heading>
             <p>
-              <ul>
-                <li style="list-style-position:inside;margin:0;padding:0;text-align:left;">Co-organized the <a href="https://xai4cv.github.io/workshop_cvpr25">4th Explainable AI for Computer Vision Workshop</a> at <a href="https://cvpr.thecvf.com/Conferences/2025">CVPR 2025</a> [June 2025]</li>
-                <li style="list-style-position:inside;margin:0;padding:0;text-align:left;">Assistant Director, <a href="https://live.ece.utexas.edu/">LIVE</a> [Sept 2023 - April 2025]</li>
-                <li style="list-style-position:inside;margin:0;padding:0;text-align:left;">Peer Reviewer for <a href="https://cvpr.thecvf.com/">CVPR</a>, <a href="https://iclr.cc/">ICLR</a>, <a href="https://nips.cc/Conferences/2023">NeurIPS</a>, <a href="https://icml.cc/">ICML</a>, <a href="https://www.computer.org/csdl/journal/tp">IEEE TPAMI</a></li>
-                <li style="list-style-position:inside;margin:0;padding:0;text-align:left;">Graduate Student Peer Mentor, <a href="https://www.ece.utexas.edu/">ECE, UT Austin </a> [Sept 2021 - Dec 2022] </li>
-                <li style="list-style-position:inside;margin:0;padding:0;text-align:left;">Workplace Happiness Task Force, <a href="https://research.samsung.com/">Samsung Research</a> [Jan 2020 - Jan 2021] </li>
-                <li style="list-style-position:inside;margin:0;padding:0;text-align:left;">Under-Graduate Council Member, <a href="https://www.iitkgp.ac.in/">IIT Kharagpur</a> [July 2018 - May 2019] </li>
-              </ul>
+              I received my Ph.D. from the <a href="https://live.ece.utexas.edu/" target="_blank" rel="noopener">Laboratory for Image and Video Engineering (LIVE)</a> at <a href="https://www.utexas.edu/" target="_blank" rel="noopener">The University of Texas at Austin</a>, advised by <a href="https://www.ece.utexas.edu/people/faculty/alan-bovik" target="_blank" rel="noopener">Prof. Alan C. Bovik</a>. My doctoral research focused on perceptual image and video quality assessment across emerging immersive mediums, including six-degree-of-freedom virtual reality, digital human avatars, HDR streaming, and cloud gaming.
             </p>
-          </td>
-        </tr>
-  
-  
-      </tbody></table>
+            <p>
+              Previously, I worked as a Research Intern on Apple's Display &amp; Color Technologies team and as a Research Engineer at <a href="https://research.samsung.com/" target="_blank" rel="noopener">Samsung Research</a>, developing real-time neural image and video enhancement algorithms deployed in Samsung Galaxy smartphones and 8K televisions. I earned my B.Tech. in Electronics and Electrical Communications Engineering from <a href="https://www.iitkgp.ac.in/" target="_blank" rel="noopener">IIT Kharagpur</a> in 2019, researching deep model acceleration with <a href="https://www.iitkgp.ac.in/department/CS/faculty/cs-jay" target="_blank" rel="noopener">Prof. Jayanta Mukhopadhyay</a>.
+            </p>
+        </div>
+        <div class="focus-line" aria-label="Research areas">
+          <span class="focus-item">Post-Training</span>
+          <span class="focus-item">Image &amp; Video Generation Models</span>
+          <span class="focus-item">Reward Modeling</span>
+          <span class="focus-item">Perceptual Visual Quality</span>
+        </div>
+      </section>
 
+      <!-- Experience & Highlights -->
+      <section class="section-block" id="experience">
+        <div class="section-head">
+          <h2 class="section-h2">Experience &amp; Highlights</h2>
+        </div>
+        <div class="exp-news-grid">
+          <div>
+            <h3 class="sub-heading">Research &amp; Industry Experience</h3>
+            <div class="career-list">
+            <div class="career-row">
+              <div class="career-date">11/2026 – Present</div>
+              <div>
+                <div class="career-role">Senior Research Scientist</div>
+                <div class="career-org"><a href="https://research.google/" target="_blank" rel="noopener">Google Research</a> · Mountain View, CA</div>
+              </div>
+            </div>
+            <div class="career-row">
+              <div class="career-date">05/2025 – 11/2026</div>
+              <div>
+                <div class="career-role">Research Scientist</div>
+                <div class="career-org"><a href="https://research.google/" target="_blank" rel="noopener">Google Research</a> · Mountain View, CA</div>
+              </div>
+            </div>
+            <div class="career-row">
+              <div class="career-date">05/2024 – 04/2025</div>
+              <div>
+                <div class="career-role">Research Intern &amp; Student Researcher</div>
+                <div class="career-org"><a href="https://research.google/" target="_blank" rel="noopener">Google Research</a> · Mountain View, CA</div>
+              </div>
+            </div>
+            <div class="career-row">
+              <div class="career-date">01/2021 – 04/2025</div>
+              <div>
+                <div class="career-role">Graduate Research Assistant (Ph.D., ECE)</div>
+                <div class="career-org"><a href="https://live.ece.utexas.edu/" target="_blank" rel="noopener">LIVE Lab, The University of Texas at Austin</a> · Advised by Prof. Alan C. Bovik</div>
+              </div>
+            </div>
+            <div class="career-row">
+              <div class="career-date">05/2022 – 08/2022</div>
+              <div>
+                <div class="career-role">Ph.D. Research Intern, Display &amp; Color Technologies</div>
+                <div class="career-org"><a href="https://www.apple.com/" target="_blank" rel="noopener">Apple</a> · Cupertino, CA</div>
+              </div>
+            </div>
+            <div class="career-row">
+              <div class="career-date">06/2019 – 01/2021</div>
+              <div>
+                <div class="career-role">Research Engineer, AI Visual Processing Lab</div>
+                <div class="career-org"><a href="https://research.samsung.com/" target="_blank" rel="noopener">Samsung Research</a> (also Research Intern, Summer 2018)</div>
+              </div>
+            </div>
+            </div>
+          </div>
 
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <tr>
-            <td style="padding:0px">
-              <br>
-              <p style="text-align:right;float:right;font-size:small;align-items:center;">
-		<script type="text/javascript" id="clustrmaps" src="//clustrmaps.com/map_v2.js?d=cCimGXM5aP44kgkD1cy26elDhIBaL4Fs3jELNHAImE4&cl=ffffff&w=a"></script>
-	
-                Source code credit to <a href="https://jonbarron.info/" target="_blank">Dr. Jon Barron</a></p>
-            </td>
-          </tr>
-        </tbody></table>
-      </td>
-    </tr>
-  </table>
+          <div>
+            <h3 class="sub-heading">Highlights &amp; News</h3>
+            <div class="news-list" id="news-feed">
+            <div class="news-row">
+              <span class="news-date">12/2026</span>
+              <span class="news-text"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" target="_blank" rel="noopener">Nano Banana 3</a> launched — worked on <strong>post-training</strong> for Google's most precise image generation &amp; editing model yet.</span>
+            </div>
+            <div class="news-row">
+              <span class="news-date">11/2026</span>
+              <span class="news-text">Started a new role as <strong>Senior Research Scientist</strong> at <a href="https://research.google/" target="_blank" rel="noopener">Google Research</a>.</span>
+            </div>
+            <div class="news-row">
+              <span class="news-date">05/2026</span>
+              <span class="news-text"><a href="https://openreview.net/forum?id=G5GipElVVe" target="_blank" rel="noopener">PIPE</a> accepted at the <strong>ICML 2026</strong> Pluralistic Alignment Workshop, and two gaming VQA papers (<a href="https://doi.org/10.1109/ICIP61757.2026.11630296" target="_blank" rel="noopener">GameScope</a> &amp; <a href="https://doi.org/10.1109/ICIP61757.2026.11630255" target="_blank" rel="noopener">MTL-VQA</a>) accepted to <strong>IEEE ICIP 2026</strong>.</span>
+            </div>
+            <div class="news-row">
+              <span class="news-date">02/2026</span>
+              <span class="news-text"><a href="https://doi.org/10.1109/TIP.2026.3663930" target="_blank" rel="noopener">HoloQA</a> published in <strong>IEEE Transactions on Image Processing (TIP)</strong>.</span>
+            </div>
+            <div class="news-row">
+              <span class="news-date">05/2025</span>
+              <span class="news-text">Transitioned to a full-time <strong>Research Scientist</strong> role at <a href="https://research.google/" target="_blank" rel="noopener">Google Research</a>.</span>
+            </div>
+            <div class="news-row">
+              <span class="news-date">04/2025</span>
+              <span class="news-text">Successfully defended my Ph.D. dissertation at UT Austin — officially Dr. Saha!</span>
+            </div>
+            <div class="news-row">
+              <span class="news-date">04/2025</span>
+              <span class="news-text"><a href="https://avinabsaha.github.io/face-expressions-70k/" target="_blank" rel="noopener">FaceExpressions-70k</a> accepted to <strong>ACM SIGGRAPH 2025</strong> in Vancouver.</span>
+            </div>
+            <div class="news-row">
+              <span class="news-date">03/2025</span>
+              <span class="news-text"><a href="https://arxiv.org/abs/2501.06481" target="_blank" rel="noopener">Focus-N-Fix</a> accepted to <strong>CVPR 2025 (Highlight)</strong>.</span>
+            </div>
+            <div class="news-row">
+              <span class="news-date">08/2024</span>
+              <span class="news-text"><a href="https://arxiv.org/abs/2408.07041" target="_blank" rel="noopener">Rendered Human Avatar VQA</a> accepted in <strong>IEEE Transactions on Image Processing</strong>.</span>
+            </div>
+            <div class="news-row archived-news">
+              <span class="news-date">05/2024</span>
+              <span class="news-text">Joined <a href="https://research.google/" target="_blank" rel="noopener">Google Research</a> as a Research Intern.</span>
+            </div>
+            <div class="news-row archived-news">
+              <span class="news-date">04/2024</span>
+              <span class="news-text"><a href="https://arxiv.org/abs/2404.09067" target="_blank" rel="noopener">Paper</a> accepted at the 3rd Explainable AI for Computer Vision (XAI4CV) Workshop, <strong>CVPR 2024</strong>.</span>
+            </div>
+            <div class="news-row archived-news">
+              <span class="news-date">11/2023</span>
+              <span class="news-text"><a href="https://arxiv.org/abs/2311.11059" target="_blank" rel="noopener">HIDRO-VQA</a> accepted at the 3rd Image/Video/Audio Quality Workshop, <strong>WACV 2024</strong>.</span>
+            </div>
+            <div class="news-row archived-news">
+              <span class="news-date">06/2023</span>
+              <span class="news-text"><a href="https://arxiv.org/abs/2304.00451" target="_blank" rel="noopener">Re-IQA</a> presented at <strong>CVPR 2023</strong> and Cloud Gaming VQA accepted in <strong>IEEE TIP</strong> &amp; <strong>IEEE SPL</strong>.</span>
+            </div>
+            </div>
+            <button type="button" class="text-toggle-btn" id="toggle-news-btn" aria-expanded="false">Show earlier milestones (2023–2024) ↓</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Optional Real X Posts Carousel (hidden until real URLs are added to X_POST_URLS) -->
+      <section class="section-block" id="updates" hidden>
+        <div class="section-head">
+          <h2 class="section-h2">On X</h2>
+          <div class="carousel-header-actions">
+            <a href="https://x.com/avinab_saha" target="_blank" rel="noopener" class="x-follow-link" id="x-follow-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l11.733 16h4.267l-11.733 -16z"/><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"/></svg>
+              @avinab_saha
+            </a>
+            <div class="carousel-nav-group" aria-label="Carousel navigation">
+              <button type="button" class="carousel-arrow" id="x-prev-btn" aria-label="Previous posts">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
+              </button>
+              <button type="button" class="carousel-arrow" id="x-next-btn" aria-label="Next posts">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="x-carousel-track" id="x-carousel-track"></div>
+        <div class="x-carousel-dots" id="x-carousel-dots" aria-label="Slide indicators"></div>
+      </section>
+
+      <!-- Publications -->
+      <section class="section-block" id="publications">
+        <div class="section-head">
+          <h2 class="section-h2" id="pub-heading">Selected Publications</h2>
+          <p class="section-note">Hover any figure to preview details · Click to zoom (* equal contribution)</p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter publications by research theme">
+          <button type="button" class="filter-btn active" id="filter-selected" data-filter="selected">Selected Papers (9)</button>
+          <button type="button" class="filter-btn" id="filter-all" data-filter="all">All Papers (17)</button>
+          <button type="button" class="filter-btn" id="filter-genai" data-filter="genai">Generative AI &amp; XAI</button>
+          <button type="button" class="filter-btn" id="filter-vr" data-filter="vr">VR &amp; Digital Humans</button>
+          <button type="button" class="filter-btn" id="filter-vqa" data-filter="vqa">Perceptual IQA / VQA &amp; Gaming</button>
+          <button type="button" class="filter-btn" id="filter-efficient" data-filter="efficient">Efficient AI</button>
+        </div>
+
+        <div class="pub-list" id="pub-list">
+<article class="pub-card" data-tags="vr vqa selected"
+            data-fig1="images/papers/holoqa_arch.webp?v=3"
+            data-fig2="images/papers/holoqa_results.webp?v=3"
+            data-cap1="HoloQA Multi-Level Mixture-of-Experts architecture combining perceptual distortion statistics with self-supervised human-body semantic representations."
+            data-cap2="Median SRCC & PLCC benchmark comparison on 720 6DoF VR human avatar videos in the LIVE-Meta database.">
+            <div class="pub-figure" tabindex="0" role="button" aria-label="Zoom figures for HoloQA">
+              <img src="images/papers/holoqa_arch.webp?v=3" alt="HoloQA architecture diagram" class="fig-default">
+              <img src="images/papers/holoqa_results.webp?v=3" alt="HoloQA benchmark results" class="fig-hover">
+              <span class="fig-hint">⇄ Results · Click to zoom</span>
+            </div>
+            <div class="pub-content">
+              <div class="pub-meta-row">
+                <span class="venue-badge">IEEE TIP 2026</span>
+                <span class="topic-label">6DoF VR · Digital Human Avatars</span>
+              </div>
+              <h3 class="pub-title">
+                <a href="https://doi.org/10.1109/TIP.2026.3663930" target="_blank" rel="noopener">HoloQA: Full Reference Video Quality Assessor of Rendered Human Avatars in Virtual Reality</a>
+              </h3>
+              <p class="pub-authors">
+                <strong>Avinab Saha</strong>, Yu-Chih Chen, Christian Häne, Jean-Charles Bazin, Ioannis Katsavounidis, Alexandre Chapiro, Alan C. Bovik
+              </p>
+              <p class="pub-venue-full">IEEE Transactions on Image Processing (TIP), Vol. 35, pp. 2210–2223, 2026</p>
+              <p class="pub-summary">
+                A multi-level Mixture-of-Experts video quality model uniting neuroscience-grounded perceptual distortion cues with self-supervised human-body semantic priors for streamed 6DoF VR avatars.
+              </p>
+              <div class="pub-actions">
+                <a href="https://doi.org/10.1109/TIP.2026.3663930" target="_blank" rel="noopener" class="pub-link">Paper</a>
+                <a href="https://live.ece.utexas.edu/research/LIVE-Meta-rendered-human-avatar/index.html" target="_blank" rel="noopener" class="pub-link">Project Page</a>
+                <button type="button" class="pub-link bib-toggle">BibTeX</button>
+              </div>
+              <div class="bibtex-drawer">
+                <button type="button" class="copy-bib-btn">Copy</button>
+                <pre>@article{saha2026holoqa,
+  author  = {Saha, Avinab and Chen, Yu-Chih and H{\"a}ne, Christian and Bazin, Jean-Charles and Katsavounidis, Ioannis and Chapiro, Alexandre and Bovik, Alan C.},
+  title   = {HoloQA: Full Reference Video Quality Assessor of Rendered Human Avatars in Virtual Reality},
+  journal = {IEEE Transactions on Image Processing},
+  volume  = {35},
+  pages   = {2210--2223},
+  year    = {2026},
+  doi     = {10.1109/TIP.2026.3663930}
+}</pre>
+              </div>
+            </div>
+          </article>
+
+<article class="pub-card hidden" data-tags="genai"
+            data-fig1="images/papers/pipe_arch.webp?v=4"
+            data-fig2="images/papers/pipe_results.webp?v=4"
+            data-cap1="PIPE framework: fitting user-specific mixture weights over K PASTA base preference types from pairwise choices and conditioning frozen SDXL via IP-Adapter cross-attention and Diffusion-DPO."
+            data-cap2="Quantitative win rates (66.2% vs. SDXL, 63.2% vs. PPD) and held-out user preference prediction accuracy (64.1% vs. 56.8% PickScore) across 5,000 Pick-a-Pic v2 users.">
+            <div class="pub-figure" tabindex="0" role="button" aria-label="Zoom figures for PIPE">
+              <img src="images/papers/pipe_arch.webp?v=4" alt="PIPE personalized preference encoding framework" class="fig-default">
+              <img src="images/papers/pipe_results.webp?v=4" alt="PIPE win rate and preference accuracy evaluation" class="fig-hover">
+              <span class="fig-hint">⇄ Win Rates · Click to zoom</span>
+            </div>
+            <div class="pub-content">
+              <div class="pub-meta-row">
+                <span class="venue-badge">ICMLW 2026</span>
+                <span class="topic-label">Personalized Text-to-Image Alignment</span>
+              </div>
+              <h3 class="pub-title">
+                <a href="https://openreview.net/forum?id=G5GipElVVe" target="_blank" rel="noopener">PIPE: Personalized Image-generation via Preference Encoding</a>
+              </h3>
+              <p class="pub-authors">
+                Moonkyung Ryu, Chih-Wei Hsu, <strong>Avinab Saha</strong>, Ofir Nabati, Guy Tennenholtz, Junfeng He, Craig Boutilier
+              </p>
+              <p class="pub-venue-full">Workshop on Pluralistic Alignment, International Conference on Machine Learning (ICML), 2026</p>
+              <p class="pub-summary">
+                Models individual user aesthetic rewards as a continuous linear combination of base preference types learned from pairwise choices, conditioning frozen diffusion models via IP-Adapter and Diffusion-DPO without expensive VLM text profiling.
+              </p>
+              <div class="pub-actions">
+                <a href="https://openreview.net/forum?id=G5GipElVVe" target="_blank" rel="noopener" class="pub-link">Paper</a>
+                <a href="https://research.google/pubs/pipe-personalized-image-generation-via-preference-encoding/" target="_blank" rel="noopener" class="pub-link">Google Research</a>
+                <a href="https://icml.cc/virtual/2026/75679" target="_blank" rel="noopener" class="pub-link">ICML Page</a>
+                <button type="button" class="pub-link bib-toggle">BibTeX</button>
+              </div>
+              <div class="bibtex-drawer">
+                <button type="button" class="copy-bib-btn">Copy</button>
+                <pre>@inproceedings{ryu2026pipe,
+  author    = {Ryu, Moonkyung and Hsu, Chih-Wei and Saha, Avinab and Nabati, Ofir and Tennenholtz, Guy and He, Junfeng and Boutilier, Craig},
+  title     = {PIPE: Personalized Image-generation via Preference Encoding},
+  booktitle = {ICML Workshop on Pluralistic Alignment},
+  year      = {2026},
+  url       = {https://openreview.net/forum?id=G5GipElVVe}
+}</pre>
+              </div>
+            </div>
+          </article>
+
+<article class="pub-card hidden" data-tags="vqa genai"
+            data-fig1="images/papers/gamescope_frames.webp?v=3"
+            data-fig2="images/papers/gamescope_stats.webp?v=3"
+            data-cap1="Sample gameplay frames from GameScope spanning 74 games across UGC & PS5 PGC in H.264, H.265, and AV1 up to 4K 60fps."
+            data-cap2="Multi-attribute perceptual annotations (Clarity, Artifacts, Immersion) and MOS distribution across 4,048 video clips.">
+            <div class="pub-figure" tabindex="0" role="button" aria-label="Zoom figures for GameScope">
+              <img src="images/papers/gamescope_frames.webp?v=3" alt="GameScope gaming dataset frames" class="fig-default">
+              <img src="images/papers/gamescope_stats.webp?v=3" alt="GameScope attribute and MOS distributions" class="fig-hover">
+              <span class="fig-hint">⇄ Statistics · Click to zoom</span>
+            </div>
+            <div class="pub-content">
+              <div class="pub-meta-row">
+                <span class="venue-badge">IEEE ICIP 2026</span>
+                <span class="topic-label">Multi-Codec VQA &amp; Vision-Language Benchmarking</span>
+              </div>
+              <h3 class="pub-title">
+                <a href="https://doi.org/10.1109/ICIP61757.2026.11630296" target="_blank" rel="noopener">GameScope: A Multi-Attribute, Multi-Codec Benchmark Dataset for Gaming Video Quality Assessment</a>
+              </h3>
+              <p class="pub-authors">
+                Rajesh Sureddi*, Shreshth Saini*, <strong>Avinab Saha</strong>, Alan C. Bovik
+              </p>
+              <p class="pub-venue-full">IEEE International Conference on Image Processing (ICIP), 2026</p>
+              <p class="pub-summary">
+                The largest multi-codec (H.264, H.265, AV1) gaming video quality benchmark to date—4,048 UGC and PGC videos annotated with ~150k human ratings across scalar MOS and semantic attributes, benchmarking modern VLMs.
+              </p>
+              <div class="pub-actions">
+                <a href="https://doi.org/10.1109/ICIP61757.2026.11630296" target="_blank" rel="noopener" class="pub-link">Paper</a>
+                <a href="https://arxiv.org/abs/2605.01272" target="_blank" rel="noopener" class="pub-link">arXiv</a>
+                <a href="https://rajeshsureddi.github.io/GameScope/" target="_blank" rel="noopener" class="pub-link">Project Page</a>
+                <button type="button" class="pub-link bib-toggle">BibTeX</button>
+              </div>
+              <div class="bibtex-drawer">
+                <button type="button" class="copy-bib-btn">Copy</button>
+                <pre>@inproceedings{sureddi2026gamescope,
+  author    = {Sureddi, Rajesh and Saini, Shreshth and Saha, Avinab and Bovik, Alan C.},
+  title     = {GameScope: A Multi-Attribute, Multi-Codec Benchmark Dataset for Gaming Video Quality Assessment},
+  booktitle = {IEEE International Conference on Image Processing (ICIP)},
+  year      = {2026},
+  doi       = {10.1109/ICIP61757.2026.11630296}
+}</pre>
+              </div>
+            </div>
+          </article>
+
+<article class="pub-card hidden" data-tags="vqa"
+            data-fig1="images/papers/mtlvqa_arch.webp?v=3"
+            data-fig2="images/papers/mtlvqa_scatter.webp?v=3"
+            data-cap1="MTL-VQA two-phase framework: label-free multi-task full-reference pre-training followed by downstream gaming NR-VQA evaluation."
+            data-cap2="Perceptual feature space distributions across diverse gaming video quality benchmarks.">
+            <div class="pub-figure" tabindex="0" role="button" aria-label="Zoom figures for MTL-VQA">
+              <img src="images/papers/mtlvqa_arch.webp?v=3" alt="MTL-VQA multi-task pretraining architecture" class="fig-default">
+              <img src="images/papers/mtlvqa_scatter.webp?v=3" alt="MTL-VQA multi-dataset scatter plots" class="fig-hover">
+              <span class="fig-hint">⇄ Feature Space · Click to zoom</span>
+            </div>
+            <div class="pub-content">
+              <div class="pub-meta-row">
+                <span class="venue-badge">IEEE ICIP 2026</span>
+                <span class="topic-label">Self-Supervised Gaming VQA</span>
+              </div>
+              <h3 class="pub-title">
+                <a href="https://doi.org/10.1109/ICIP61757.2026.11630255" target="_blank" rel="noopener">Learning Perceptual Representations for Gaming NR-VQA with Multi-Task FR Signals</a>
+              </h3>
+              <p class="pub-authors">
+                Yu-Chih Chen, Michael Wang, Chieh-Dun Wen, Kai-Siang Ma, <strong>Avinab Saha</strong>, Li-Heng Chen, Alan C. Bovik
+              </p>
+              <p class="pub-venue-full">IEEE International Conference on Image Processing (ICIP), 2026</p>
+              <p class="pub-summary">
+                Multi-task representation learning (MTL-VQA) using complementary proxy full-reference metrics with adaptive task weighting for label-efficient no-reference gaming video quality prediction.
+              </p>
+              <div class="pub-actions">
+                <a href="https://doi.org/10.1109/ICIP61757.2026.11630255" target="_blank" rel="noopener" class="pub-link">Paper</a>
+                <a href="https://arxiv.org/abs/2602.11903" target="_blank" rel="noopener" class="pub-link">arXiv</a>
+                <a href="https://github.com/nycu-m3-lab/mtlvqa" target="_blank" rel="noopener" class="pub-link">Code</a>
+                <button type="button" class="pub-link bib-toggle">BibTeX</button>
+              </div>
+              <div class="bibtex-drawer">
+                <button type="button" class="copy-bib-btn">Copy</button>
+                <pre>@inproceedings{chen2026mtlvqa,
+  author    = {Chen, Yu-Chih and Wang, Michael and Wen, Chieh-Dun and Ma, Kai-Siang and Saha, Avinab and Chen, Li-Heng and Bovik, Alan C.},
+  title     = {Learning Perceptual Representations for Gaming NR-VQA with Multi-Task FR Signals},
+  booktitle = {IEEE International Conference on Image Processing (ICIP)},
+  year      = {2026},
+  doi       = {10.1109/ICIP61757.2026.11630255}
+}</pre>
+              </div>
+            </div>
+          </article>
+
+<article class="pub-card hidden" data-tags="genai efficient"
+            data-fig1="images/papers/tabes_arch.webp?v=4"
+            data-fig2="images/papers/tabes_results.webp?v=4"
+            data-cap1="TABES Backward-on-Entropy (BoE) steering: computing Token Importance Scores (TIS) via a single backward pass with sparse ActiveQueryAttention over active masked positions."
+            data-cap2="Avoiding trajectory hallucination lock-in on mathematical reasoning and achieving superior accuracy–NFE Pareto performance across HumanEval, MBPP, GSM8K, and MATH.">
+            <div class="pub-figure" tabindex="0" role="button" aria-label="Zoom figures for TABES">
+              <img src="images/papers/tabes_arch.webp?v=4" alt="TABES Backward-on-Entropy steering architecture" class="fig-default">
+              <img src="images/papers/tabes_results.webp?v=4" alt="TABES reasoning trajectories and Pareto curves" class="fig-hover">
+              <span class="fig-hint">⇄ Pareto Curves · Click to zoom</span>
+            </div>
+            <div class="pub-content">
+              <div class="pub-meta-row">
+                <span class="venue-badge">arXiv 2026</span>
+                <span class="topic-label">Masked Diffusion LLMs · Inference-Time Steering</span>
+              </div>
+              <h3 class="pub-title">
+                <a href="https://arxiv.org/abs/2602.00250" target="_blank" rel="noopener">TABES: Trajectory-Aware Backward-on-Entropy Steering for Masked Diffusion Models</a>
+              </h3>
+              <p class="pub-authors">
+                Shreshth Saini, <strong>Avinab Saha</strong>, Balu Adsumilli, Neil Birkbeck, Yilin Wang, Alan C. Bovik
+              </p>
+              <p class="pub-venue-full">arXiv Preprint arXiv:2602.00250, 2026</p>
+              <p class="pub-summary">
+                Training-free gradient-guided decoding for discrete masked diffusion language models that prioritizes unmasking tokens maximizing expected future entropy reduction via a single sparse backward pass.
+              </p>
+              <div class="pub-actions">
+                <a href="https://arxiv.org/abs/2602.00250" target="_blank" rel="noopener" class="pub-link">arXiv</a>
+                <a href="https://arxiv.org/pdf/2602.00250" target="_blank" rel="noopener" class="pub-link">PDF</a>
+                <button type="button" class="pub-link bib-toggle">BibTeX</button>
+              </div>
+              <div class="bibtex-drawer">
+                <button type="button" class="copy-bib-btn">Copy</button>
+                <pre>@article{saini2026tabes,
+  author  = {Saini, Shreshth and Saha, Avinab and Adsumilli, Balu and Birkbeck, Neil and Wang, Yilin and Bovik, Alan C.},
+  title   = {TABES: Trajectory-Aware Backward-on-Entropy Steering for Masked Diffusion Models},
+  journal = {arXiv preprint arXiv:2602.00250},
+  year    = {2026}
+}</pre>
+              </div>
+            </div>
+          </article>
+
+<article class="pub-card" data-tags="vr selected"
+            data-fig1="images/papers/face70k_teaser.webp?v=3"
+            data-fig2="images/papers/face70k_multiview.webp?v=3"
+            data-cap1="FaceExpressions-70k teaser: peak-to-neutral facial expression sequences evaluated via crowdsourced subjective comparisons to build intra- and inter-expression perceptual difference matrices."
+            data-cap2="High-resolution multi-view facial expression capture and 3D landmark transitions from the MultiFace corpus.">
+            <div class="pub-figure" tabindex="0" role="button" aria-label="Zoom figures for FaceExpressions-70k">
+              <img src="images/papers/face70k_teaser.webp?v=3" alt="FaceExpressions-70k SIGGRAPH 2025 teaser" class="fig-default">
+              <img src="images/papers/face70k_multiview.webp?v=3" alt="Multi-view facial expression capture" class="fig-hover">
+              <span class="fig-hint">⇄ Multi-View · Click to zoom</span>
+            </div>
+            <div class="pub-content">
+              <div class="pub-meta-row">
+                <span class="venue-badge">ACM SIGGRAPH 2025</span>
+                <span class="topic-label">Facial Perception · Digital Humans</span>
+              </div>
+              <h3 class="pub-title">
+                <a href="https://dl.acm.org/doi/10.1145/3721238.3730653" target="_blank" rel="noopener">FaceExpressions-70k: A Dataset of Perceived Expression Differences</a>
+              </h3>
+              <p class="pub-authors">
+                <strong>Avinab Saha</strong>, Yu-Chih Chen, Jean-Charles Bazin, Christian Häne, Ioannis Katsavounidis, Alexandre Chapiro, Alan C. Bovik
+              </p>
+              <p class="pub-venue-full">ACM SIGGRAPH 2025 Conference Proceedings, 2025</p>
+              <p class="pub-summary">
+                Introduces 70,500 crowdsourced perceptual facial expression comparisons across 1,000+ participants to train expression difference predictors and guide latency &amp; sampling thresholds for driving real-time face avatars.
+              </p>
+              <div class="pub-actions">
+                <a href="https://dl.acm.org/doi/pdf/10.1145/3721238.3730653" target="_blank" rel="noopener" class="pub-link">Paper</a>
+                <a href="https://dl.acm.org/doi/10.1145/3721238.3730653" target="_blank" rel="noopener" class="pub-link">HTML</a>
+                <a href="https://avinabsaha.github.io/face-expressions-70k/" target="_blank" rel="noopener" class="pub-link">Project Page</a>
+                <a href="https://github.com/avinabsaha/face-expressions-70k" target="_blank" rel="noopener" class="pub-link">Database</a>
+                <a href="https://youtu.be/PSSDaqYTyKY" target="_blank" rel="noopener" class="pub-link">Video</a>
+                <button type="button" class="pub-link bib-toggle">BibTeX</button>
+              </div>
+              <div class="bibtex-drawer">
+                <button type="button" class="copy-bib-btn">Copy</button>
+                <pre>@inproceedings{saha2025faceexpressions,
+  author    = {Saha, Avinab and Chen, Yu-Chih and Bazin, Jean-Charles and H{\"a}ne, Christian and Katsavounidis, Ioannis and Chapiro, Alexandre and Bovik, Alan C.},
+  title     = {FaceExpressions-70k: A Dataset of Perceived Expression Differences},
+  booktitle = {ACM SIGGRAPH 2025 Conference Proceedings},
+  year      = {2025},
+  doi       = {10.1145/3721238.3730653}
+}</pre>
+              </div>
+            </div>
+          </article>
+
+<article class="pub-card" data-tags="genai selected"
+            data-fig1="images/papers/fnf_clean_teaser.webp?v=3"
+            data-fig2="images/papers/fnf_arch.webp?v=3"
+            data-cap1="Focus-N-Fix targeted improvements on localized visual artifacts ('A stop sign out in the middle of nowhere') and prompt alignment ('A pear in a robot's hand') without degrading surrounding image structure."
+            data-cap2="Focus-N-Fix region-aware reward fine-tuning pipeline enforcing a regional constraint outside the detected problematic mask M(I₀).">
+            <div class="pub-figure" tabindex="0" role="button" aria-label="Zoom figures for Focus-N-Fix">
+              <img src="images/papers/fnf_clean_teaser.webp?v=3" alt="Focus-N-Fix artifact and alignment visual improvements" class="fig-default">
+              <img src="images/papers/fnf_arch.webp?v=3" alt="Focus-N-Fix region-aware fine-tuning diagram" class="fig-hover">
+              <span class="fig-hint">⇄ Method · Click to zoom</span>
+            </div>
+            <div class="pub-content">
+              <div class="pub-meta-row">
+                <span class="venue-badge">CVPR 2025</span>
+                <span class="award-badge">Highlight</span>
+                <span class="topic-label">Diffusion Model Post-Training</span>
+              </div>
+              <h3 class="pub-title">
+                <a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Xing_Focus-N-Fix_Region-Aware_Fine-Tuning_for_Text-to-Image_Generation_CVPR_2025_paper.pdf" target="_blank" rel="noopener">Focus-N-Fix: Region-Aware Fine-Tuning for Text-to-Image Generation</a>
+              </h3>
+              <p class="pub-authors">
+                Xiaoying Xing*, <strong>Avinab Saha*</strong>, Junfeng He*, Susan Hao, Paul Vicol, Moonkyung Ryu, Gang Li, Sahil Singla, Sarah Young, Yinxiao Li, Feng Yang, Deepak Ramachandran
+              </p>
+              <p class="pub-venue-full">IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2025</p>
+              <p class="pub-summary">
+                Region-constrained reward fine-tuning for diffusion models that selectively repairs localized artifacts and prompt misalignments while preventing reward hacking and preserving global scene composition.
+              </p>
+              <div class="pub-actions">
+                <a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Xing_Focus-N-Fix_Region-Aware_Fine-Tuning_for_Text-to-Image_Generation_CVPR_2025_paper.pdf" target="_blank" rel="noopener" class="pub-link">Paper</a>
+                <a href="https://arxiv.org/abs/2501.06481" target="_blank" rel="noopener" class="pub-link">arXiv</a>
+                <a href="https://youtu.be/z-wRQT2B3r4" target="_blank" rel="noopener" class="pub-link">Video</a>
+                <button type="button" class="pub-link bib-toggle">BibTeX</button>
+              </div>
+              <div class="bibtex-drawer">
+                <button type="button" class="copy-bib-btn">Copy</button>
+                <pre>@inproceedings{xing2025focusnfix,
+  author    = {Xing, Xiaoying and Saha, Avinab and He, Junfeng and Hao, Susan and Vicol, Paul and Ryu, Moonkyung and Li, Gang and Singla, Sahil and Young, Sarah and Li, Yinxiao and Yang, Feng and Ramachandran, Deepak},
+  title     = {Focus-N-Fix: Region-Aware Fine-Tuning for Text-to-Image Generation},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  year      = {2025}
+}</pre>
+              </div>
+            </div>
+          </article>
+
+<article class="pub-card hidden" data-tags="vr vqa"
+            data-fig1="images/papers/avatardb_grid.webp?v=3"
+            data-fig2="images/papers/avatardb_pipeline.webp?v=3"
+            data-cap1="Standing and sitting volumetric human avatars from the LIVE-Meta 6DoF VR Human Avatar VQA Database."
+            data-cap2="Volumetric 6DoF simulation-rendering pipeline (Metastage capture → mesh-to-texture → HMD rendering) and interactive VR rating environment.">
+            <div class="pub-figure" tabindex="0" role="button" aria-label="Zoom figures for Rendered Human Avatar VQA">
+              <img src="images/papers/avatardb_grid.webp?v=3" alt="Rendered 3D human avatars in virtual reality" class="fig-default">
+              <img src="images/papers/avatardb_pipeline.webp?v=3" alt="Volumetric 6DoF simulation pipeline and VR tool" class="fig-hover">
+              <span class="fig-hint">⇄ 6DoF Pipeline · Click to zoom</span>
+            </div>
+            <div class="pub-content">
+              <div class="pub-meta-row">
+                <span class="venue-badge">IEEE TIP 2024</span>
+                <span class="topic-label">6DoF VR Psychophysics &amp; VQA</span>
+              </div>
+              <h3 class="pub-title">
+                <a href="https://ieeexplore.ieee.org/abstract/document/10704572/" target="_blank" rel="noopener">Subjective and Objective Quality Assessment of Rendered Human Avatar Videos in Virtual Reality</a>
+              </h3>
+              <p class="pub-authors">
+                Yu-Chih Chen, <strong>Avinab Saha</strong>, Alexandre Chapiro, Christian Häne, Jean-Charles Bazin, Bo Qiu, Stefano Zanetti, Ioannis Katsavounidis, Alan C. Bovik
+              </p>
+              <p class="pub-venue-full">IEEE Transactions on Image Processing (TIP), Vol. 33, pp. 5740–5754, 2024</p>
+              <p class="pub-summary">
+                Establishes the LIVE-Meta Rendered Human Avatar VQA Database—720 volumetric avatar videos across 20 spatial, frame-rate, and latency distortion conditions rated inside 6DoF VR headsets.
+              </p>
+              <div class="pub-actions">
+                <a href="https://ieeexplore.ieee.org/abstract/document/10704572/" target="_blank" rel="noopener" class="pub-link">Paper</a>
+                <a href="https://arxiv.org/abs/2408.07041" target="_blank" rel="noopener" class="pub-link">arXiv</a>
+                <a href="https://live.ece.utexas.edu/research/LIVE-Meta-rendered-human-avatar/index.html" target="_blank" rel="noopener" class="pub-link">Project Page</a>
+                <a href="https://forms.gle/HwoXbkLWQUerADM38" target="_blank" rel="noopener" class="pub-link">Database</a>
+                <button type="button" class="pub-link bib-toggle">BibTeX</button>
+              </div>
+              <div class="bibtex-drawer">
+                <button type="button" class="copy-bib-btn">Copy</button>
+                <pre>@article{chen2024avatar,
+  author  = {Chen, Yu-Chih and Saha, Avinab and Chapiro, Alexandre and H{\"a}ne, Christian and Bazin, Jean-Charles and Qiu, Bo and Zanetti, Stefano and Katsavounidis, Ioannis and Bovik, Alan C.},
+  title   = {Subjective and Objective Quality Assessment of Rendered Human Avatar Videos in Virtual Reality},
+  journal = {IEEE Transactions on Image Processing},
+  volume  = {33},
+  pages   = {5740--5754},
+  year    = {2024},
+  doi     = {10.1109/TIP.2024.3468881}
+}</pre>
+              </div>
+            </div>
+          </article>
+
+<article class="pub-card hidden" data-tags="genai vqa"
+            data-fig1="images/papers/ntire24_arch.webp?v=4"
+            data-fig2="images/papers/ntire24_results.webp?v=4"
+            data-cap1="UT Austin Team IQ Analyzers Mixture-of-Experts architecture combining Re-IQA, BLIP-2, ImageBind, VILA, DINOv2, and ImageReward representations."
+            data-cap2="Predicted quality vs. subjective MOS scatter plot and Track 1 leaderboard benchmark comparison (0.9065 Main Score, 0.9217 PLCC, 0.8912 SRCC).">
+            <div class="pub-figure" tabindex="0" role="button" aria-label="Zoom figures for NTIRE 2024 AIGC Quality Assessment">
+              <img src="images/papers/ntire24_arch.webp?v=4" alt="NTIRE 2024 AIGC QA Mixture-of-Experts pipeline" class="fig-default">
+              <img src="images/papers/ntire24_results.webp?v=4" alt="NTIRE 2024 AIGC QA correlation and leaderboard benchmark" class="fig-hover">
+              <span class="fig-hint">⇄ Benchmark · Click to zoom</span>
+            </div>
+            <div class="pub-content">
+              <div class="pub-meta-row">
+                <span class="venue-badge">CVPRW 2024 (NTIRE)</span>
+                <span class="topic-label">AI-Generated Image &amp; Video Quality</span>
+              </div>
+              <h3 class="pub-title">
+                <a href="https://openaccess.thecvf.com/content/CVPR2024W/NTIRE/html/Liu_NTIRE_2024_Quality_Assessment_of_AI-Generated_Content_Challenge_CVPRW_2024_paper.html" target="_blank" rel="noopener">NTIRE 2024 Quality Assessment of AI-Generated Content Challenge</a>
+              </h3>
+              <p class="pub-authors">
+                Xiaohong Liu*, Xiongkuo Min*, Guangtao Zhai*, Chunyi Li*, Tengchuan Kou*, Wei Sun*, Haoning Wu*, ..., Radu Timofte*, ..., <strong>Avinab Saha</strong>, Sandeep Mishra, Shashank Gupta, Rajesh Sureddi, Oindrila Saha, et al.
+              </p>
+              <p class="pub-venue-full">IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW), pp. 6332–6362, 2024</p>
+              <p class="pub-summary">
+                Benchmarks blind perceptual quality predictors for text-to-image and text-to-video generative models; led UT Austin's Team IQ Analyzers, uniting Re-IQA distortion cues with BLIP-2, ImageBind, VILA, DINOv2, and ImageReward experts.
+              </p>
+              <div class="pub-actions">
+                <a href="https://openaccess.thecvf.com/content/CVPR2024W/NTIRE/papers/Liu_NTIRE_2024_Quality_Assessment_of_AI-Generated_Content_Challenge_CVPRW_2024_paper.pdf" target="_blank" rel="noopener" class="pub-link">Paper</a>
+                <a href="https://arxiv.org/abs/2404.16687" target="_blank" rel="noopener" class="pub-link">arXiv</a>
+                <button type="button" class="pub-link bib-toggle">BibTeX</button>
+              </div>
+              <div class="bibtex-drawer">
+                <button type="button" class="copy-bib-btn">Copy</button>
+                <pre>@inproceedings{liu2024ntire,
+  author    = {Liu, Xiaohong and Min, Xiongkuo and Zhai, Guangtao and Li, Chunyi and Kou, Tengchuan and Sun, Wei and Wu, Haoning and Gao, Yixuan and Cao, Yuqin and Zhang, Zicheng and Wu, Xiele and Timofte, Radu and Saha, Avinab and Mishra, Sandeep and Gupta, Shashank and Sureddi, Rajesh and Saha, Oindrila and others},
+  title     = {NTIRE 2024 Quality Assessment of AI-Generated Content Challenge},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops},
+  pages     = {6332--6362},
+  year      = {2024}
+}</pre>
+              </div>
+            </div>
+          </article>
+
+<article class="pub-card" data-tags="genai selected"
+            data-fig1="images/papers/xai_tcav.webp?v=3"
+            data-fig2="images/papers/xai_gradcam.webp?v=3"
+            data-cap1="Concept-based TCAV probing across spatial and spatio-temporal layers of Video Swin Transformer and I3D action recognition backbones."
+            data-cap2="Extracted object/scene concepts and Grad-CAM attribution analysis highlighting background bias limitations in video classifiers.">
+            <div class="pub-figure" tabindex="0" role="button" aria-label="Zoom figures for Explainability in Video Action Recognition">
+              <img src="images/papers/xai_tcav.webp?v=3" alt="TCAV concept attribution for Video Swin Transformer" class="fig-default">
+              <img src="images/papers/xai_gradcam.webp?v=3" alt="Spatial concepts and Grad-CAM video attribution" class="fig-hover">
+              <span class="fig-hint">⇄ Attributions · Click to zoom</span>
+            </div>
+            <div class="pub-content">
+              <div class="pub-meta-row">
+                <span class="venue-badge">CVPRW 2024 (XAI4CV)</span>
+                <span class="topic-label">Explainable Video Understanding</span>
+              </div>
+              <h3 class="pub-title">
+                <a href="https://arxiv.org/abs/2404.09067" target="_blank" rel="noopener">Exploring Explainability in Video Action Recognition</a>
+              </h3>
+              <p class="pub-authors">
+                <strong>Avinab Saha*</strong>, Shashank Gupta*, Sravan Kumar Ankireddy*, Karl Chahine, Joydeep Ghosh
+              </p>
+              <p class="pub-venue-full">3rd Explainable AI for Computer Vision (XAI4CV) Workshop, IEEE/CVF CVPR, 2024</p>
+              <p class="pub-summary">
+                Adapts Testing with Concept Activation Vectors (TCAV) to 3D CNN and Video Swin Transformer architectures to quantify how static background bias versus dynamic motion concepts drive action predictions.
+              </p>
+              <div class="pub-actions">
+                <a href="https://arxiv.org/abs/2404.09067" target="_blank" rel="noopener noreferrer" class="pub-link">arXiv</a>
+                <a href="https://youtu.be/o2YmzPXtAgc?t=5718" target="_blank" rel="noopener noreferrer" class="pub-link">Video</a>
+                <a href="https://drive.google.com/file/d/1DkiegHwlJOU-ESersXNucU6Iv6b1B7Na/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="pub-link">Poster</a>
+                <a href="https://drive.google.com/file/d/1_h77qYKGJ74CPrZhAe5gQuEzpF91J2My/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="pub-link">Slides</a>
+                <button type="button" class="pub-link bib-toggle">BibTeX</button>
+              </div>
+              <div class="bibtex-drawer">
+                <button type="button" class="copy-bib-btn">Copy</button>
+                <pre>@inproceedings{saha2024exploring,
+  author    = {Saha, Avinab and Gupta, Shashank and Ankireddy, Sravan Kumar and Chahine, Karl and Ghosh, Joydeep},
+  title     = {Exploring Explainability in Video Action Recognition},
+  booktitle = {3rd Explainable AI for Computer Vision (XAI4CV) Workshop, CVPR},
+  year      = {2024}
+}</pre>
+              </div>
+            </div>
+          </article>
+
+<article class="pub-card" data-tags="vqa selected"
+            data-fig1="images/papers/hidrovqa_arch.webp?v=3"
+            data-fig2="images/papers/hidrovqa_frames_hd.webp?v=3"
+            data-cap1="HIDRO-VQA two-stage framework: self-supervised PQ/HDR contrastive representation learning followed by downstream HDR video quality regression."
+            data-cap2="Diverse 10-bit PQ High Dynamic Range video sequences used to train the self-supervised HDR quality oracle.">
+            <div class="pub-figure" tabindex="0" role="button" aria-label="Zoom figures for HIDRO-VQA">
+              <img src="images/papers/hidrovqa_arch.webp?v=3" alt="HIDRO-VQA two-stage architecture" class="fig-default">
+              <img src="images/papers/hidrovqa_frames_hd.webp?v=3" alt="High Dynamic Range video sample frames" class="fig-hover">
+              <span class="fig-hint">⇄ HDR Corpus · Click to zoom</span>
+            </div>
+            <div class="pub-content">
+              <div class="pub-meta-row">
+                <span class="venue-badge">WACVW 2024</span>
+                <span class="topic-label">High Dynamic Range Video Quality</span>
+              </div>
+              <h3 class="pub-title">
+                <a href="https://openaccess.thecvf.com/content/WACV2024W/VAQ/html/Saini_HIDRO-VQA_High_Dynamic_Range_Oracle_for_Video_Quality_Assessment_WACVW_2024_paper.html" target="_blank" rel="noopener">HIDRO-VQA: High Dynamic Range Oracle for Video Quality Assessment</a>
+              </h3>
+              <p class="pub-authors">
+                Shreshth Saini*, <strong>Avinab Saha*</strong>, Alan C. Bovik
+              </p>
+              <p class="pub-venue-full">3rd Workshop on Image/Video/Audio Quality in Computer Vision and Generative AI, IEEE/CVF WACV, 2024</p>
+              <p class="pub-summary">
+                Self-supervised contrastive fine-tuning tailored to 10-bit PQ HDR luminance ranges and tone-mapping distortions, delivering accurate no-reference HDR video quality assessment.
+              </p>
+              <div class="pub-actions">
+                <a href="https://openaccess.thecvf.com/content/WACV2024W/VAQ/html/Saini_HIDRO-VQA_High_Dynamic_Range_Oracle_for_Video_Quality_Assessment_WACVW_2024_paper.html" target="_blank" rel="noopener" class="pub-link">Paper</a>
+                <a href="https://arxiv.org/abs/2311.11059" target="_blank" rel="noopener" class="pub-link">arXiv</a>
+                <a href="https://github.com/avinabsaha/HIDRO-VQA" target="_blank" rel="noopener" class="pub-link">Code</a>
+                <a href="https://drive.google.com/file/d/1oxkxcfGiN9auunh4MhNYAGcucfbG9emD/view?usp=sharing" target="_blank" rel="noopener" class="pub-link">Slides</a>
+                <button type="button" class="pub-link bib-toggle">BibTeX</button>
+              </div>
+              <div class="bibtex-drawer">
+                <button type="button" class="copy-bib-btn">Copy</button>
+                <pre>@inproceedings{saini2024hidrovqa,
+  author    = {Saini, Shreshth and Saha, Avinab and Bovik, Alan C.},
+  title     = {HIDRO-VQA: High Dynamic Range Oracle for Video Quality Assessment},
+  booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) Workshops},
+  year      = {2024}
+}</pre>
+              </div>
+            </div>
+          </article>
+
+<article class="pub-card" data-tags="vqa selected"
+            data-fig1="images/papers/reiqa_arch_hd.webp?v=3"
+            data-fig2="images/papers/reiqa_tsne_hd.webp?v=3"
+            data-cap1="Re-IQA dual-encoder Mixture-of-Experts architecture fusing complementary unsupervised Quality-Aware and Content-Aware representations."
+            data-cap2="t-SNE visualization of learned Re-IQA latent clusters cleanly separating synthetic distortions (AWGN, JPEG, Blur) and in-the-wild UGC.">
+            <div class="pub-figure" tabindex="0" role="button" aria-label="Zoom figures for Re-IQA">
+              <img src="images/papers/reiqa_arch_hd.webp?v=3" alt="Re-IQA dual-encoder architecture" class="fig-default">
+              <img src="images/papers/reiqa_tsne_hd.webp?v=3" alt="Re-IQA t-SNE distortion latent clusters" class="fig-hover">
+              <span class="fig-hint">⇄ Latent t-SNE · Click to zoom</span>
+            </div>
+            <div class="pub-content">
+              <div class="pub-meta-row">
+                <span class="venue-badge">CVPR 2023</span>
+                <span class="topic-label">Self-Supervised Image Quality</span>
+              </div>
+              <h3 class="pub-title">
+                <a href="https://openaccess.thecvf.com/content/CVPR2023/html/Saha_Re-IQA_Unsupervised_Learning_for_Image_Quality_Assessment_in_the_Wild_CVPR_2023_paper.html" target="_blank" rel="noopener">Re-IQA: Unsupervised Learning for Image Quality Assessment in the Wild</a>
+              </h3>
+              <p class="pub-authors">
+                <strong>Avinab Saha*</strong>, Sandeep Mishra*, Alan C. Bovik
+              </p>
+              <p class="pub-venue-full">IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2023</p>
+              <p class="pub-summary">
+                Decouples low-level perceptual distortion learning from high-level semantic content learning via two complementary self-supervised contrastive encoders for state-of-the-art blind IQA in the wild.
+              </p>
+              <div class="pub-actions">
+                <a href="https://openaccess.thecvf.com/content/CVPR2023/html/Saha_Re-IQA_Unsupervised_Learning_for_Image_Quality_Assessment_in_the_Wild_CVPR_2023_paper.html" target="_blank" rel="noopener" class="pub-link">Paper</a>
+                <a href="https://arxiv.org/abs/2304.00451" target="_blank" rel="noopener" class="pub-link">arXiv</a>
+                <a href="https://github.com/avinabsaha/ReIQA" target="_blank" rel="noopener" class="pub-link">Code</a>
+                <a href="https://www.youtube.com/watch?v=gHIAC-L3eFg" target="_blank" rel="noopener" class="pub-link">Video</a>
+                <a href="https://drive.google.com/file/d/1aIob7YE77hT_LEARGftYdw1nINOLzENo/view?usp=sharing" target="_blank" rel="noopener" class="pub-link">Poster</a>
+                <a href="https://drive.google.com/file/d/1ckDpkJaj7Hk0KBX3g_0Kfpw3CBvPnGFE/view?usp=sharing" target="_blank" rel="noopener" class="pub-link">Slides</a>
+                <button type="button" class="pub-link bib-toggle">BibTeX</button>
+              </div>
+              <div class="bibtex-drawer">
+                <button type="button" class="copy-bib-btn">Copy</button>
+                <pre>@inproceedings{saha2023reiqa,
+  author    = {Saha, Avinab and Mishra, Sandeep and Bovik, Alan C.},
+  title     = {Re-IQA: Unsupervised Learning for Image Quality Assessment in the Wild},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  pages     = {5846--5855},
+  year      = {2023}
+}</pre>
+              </div>
+            </div>
+          </article>
+
+<article class="pub-card" data-tags="vqa selected"
+            data-fig1="images/papers/gamingdb_mosaic.webp?v=3"
+            data-fig2="images/papers/gamingdb_pipeline_rd.webp?v=3"
+            data-cap1="Landscape and portrait mobile cloud gaming sequences from the LIVE-Meta Mobile Cloud Gaming VQA Database."
+            data-cap2="Adaptive mobile cloud gaming transmission pipeline, multi-resolution rate-distortion curves, and NR-VQA SROCC distributions.">
+            <div class="pub-figure" tabindex="0" role="button" aria-label="Zoom figures for Mobile Cloud Gaming Study">
+              <img src="images/papers/gamingdb_mosaic.webp?v=3" alt="Mobile cloud gaming dataset sequences" class="fig-default">
+              <img src="images/papers/gamingdb_pipeline_rd.webp?v=3" alt="Cloud gaming pipeline and rate-distortion curves" class="fig-hover">
+              <span class="fig-hint">⇄ Pipeline &amp; R-D · Click to zoom</span>
+            </div>
+            <div class="pub-content">
+              <div class="pub-meta-row">
+                <span class="venue-badge">IEEE TIP 2023</span>
+                <span class="topic-label">Cloud Gaming Psychophysics &amp; VQA</span>
+              </div>
+              <h3 class="pub-title">
+                <a href="https://ieeexplore.ieee.org/abstract/document/10144608" target="_blank" rel="noopener">Study of Subjective and Objective Quality Assessment of Mobile Cloud Gaming Videos</a>
+              </h3>
+              <p class="pub-authors">
+                <strong>Avinab Saha</strong>, Yu-Chih Chen, Chase Davis, Bo Qiu, Xiaoming Wang, Rahul Gowda, Ioannis Katsavounidis, Alan C. Bovik
+              </p>
+              <p class="pub-venue-full">IEEE Transactions on Image Processing (TIP), Vol. 32, pp. 3295–3310, 2023</p>
+              <p class="pub-summary">
+                Large-scale mobile human study of 600 portrait and landscape cloud gaming videos across resolution-bitrate ladders, providing MLE-recovered perceptual quality curves for mobile streaming optimization.
+              </p>
+              <div class="pub-actions">
+                <a href="https://ieeexplore.ieee.org/abstract/document/10144608" target="_blank" rel="noopener" class="pub-link">Paper</a>
+                <a href="https://arxiv.org/abs/2305.17260" target="_blank" rel="noopener" class="pub-link">arXiv</a>
+                <a href="https://live.ece.utexas.edu/research/LIVE-Meta-Mobile-Cloud-Gaming/index.html" target="_blank" rel="noopener" class="pub-link">Project Page</a>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSfA6datdZ3NWSOekUxANspiU6caX-4UrzL11cA_1quubf_-JA/viewform" target="_blank" rel="noopener" class="pub-link">Database</a>
+                <a href="https://drive.google.com/file/d/1JyLvTekif-q8R8f_90VoHcSPdLPzHH9M/view" target="_blank" rel="noopener" class="pub-link">Slides</a>
+                <button type="button" class="pub-link bib-toggle">BibTeX</button>
+              </div>
+              <div class="bibtex-drawer">
+                <button type="button" class="copy-bib-btn">Copy</button>
+                <pre>@article{saha2023mcg,
+  author  = {Saha, Avinab and Chen, Yu-Chih and Davis, Chase and Qiu, Bo and Wang, Xiaoming and Gowda, Rahul and Katsavounidis, Ioannis and Bovik, Alan C.},
+  title   = {Study of Subjective and Objective Quality Assessment of Mobile Cloud Gaming Videos},
+  journal = {IEEE Transactions on Image Processing},
+  volume  = {32},
+  pages   = {3295--3310},
+  year    = {2023},
+  doi     = {10.1109/TIP.2023.3281170}
+}</pre>
+              </div>
+            </div>
+          </article>
+
+<article class="pub-card" data-tags="vqa selected"
+            data-fig1="images/papers/frontiers23_taxonomy.webp?v=4"
+            data-fig2="images/papers/frontiers23_domains.webp?v=4"
+            data-cap1="Taxonomy of classical FR, RR, and NR perceptual VQA paradigms alongside modern benchmarks spanning UGC, HDR, HFR, Cloud Gaming, VR/AR, and Streaming QoE."
+            data-cap2="Interactive cloud gaming infrastructure loop and virtual reality video streaming paradigms (foveated, omnidirectional, and viewport-dependent).">
+            <div class="pub-figure" tabindex="0" role="button" aria-label="Zoom figures for Perceptual Video Quality Assessment Survey">
+              <img src="images/papers/frontiers23_taxonomy.webp?v=4" alt="Perceptual Video Quality Assessment taxonomy and surveyed domains" class="fig-default">
+              <img src="images/papers/frontiers23_domains.webp?v=4" alt="Cloud gaming and VR streaming pipelines" class="fig-hover">
+              <span class="fig-hint">⇄ Pipelines · Click to zoom</span>
+            </div>
+            <div class="pub-content">
+              <div class="pub-meta-row">
+                <span class="venue-badge">Frontiers in Signal Processing 2023</span>
+                <span class="topic-label">Immersive &amp; Streaming VQA Survey</span>
+              </div>
+              <h3 class="pub-title">
+                <a href="https://www.frontiersin.org/journals/signal-processing/articles/10.3389/frsip.2023.1193523/full" target="_blank" rel="noopener">Perceptual Video Quality Assessment: The Journey Continues!</a>
+              </h3>
+              <p class="pub-authors">
+                <strong>Avinab Saha*</strong>, Sai Karthikey Pentapati*, Zaixi Shang*, Ramit Pahwa*, Bowen Chen*, Hakan Emre Gedik*, Sandeep Mishra*, Alan C. Bovik*
+              </p>
+              <p class="pub-venue-full">Frontiers in Signal Processing, Vol. 3, Article 1193523, 2023</p>
+              <p class="pub-summary">
+                Comprehensive review of psychometric subjective VQA methodologies, benchmark databases, and objective FR/NR video quality models across UGC, HDR, high frame rate, cloud gaming, 360° VR/AR, and adaptive streaming QoE.
+              </p>
+              <div class="pub-actions">
+                <a href="https://www.frontiersin.org/journals/signal-processing/articles/10.3389/frsip.2023.1193523/full" target="_blank" rel="noopener" class="pub-link">Paper</a>
+                <a href="https://www.frontiersin.org/journals/signal-processing/articles/10.3389/frsip.2023.1193523/pdf" target="_blank" rel="noopener" class="pub-link">PDF</a>
+                <button type="button" class="pub-link bib-toggle">BibTeX</button>
+              </div>
+              <div class="bibtex-drawer">
+                <button type="button" class="copy-bib-btn">Copy</button>
+                <pre>@article{saha2023perceptual,
+  author  = {Saha, Avinab and Pentapati, Sai Karthikey and Shang, Zaixi and Pahwa, Ramit and Chen, Bowen and Gedik, Hakan Emre and Mishra, Sandeep and Bovik, Alan C.},
+  title   = {Perceptual Video Quality Assessment: The Journey Continues!},
+  journal = {Frontiers in Signal Processing},
+  volume  = {3},
+  pages   = {1193523},
+  year    = {2023},
+  doi     = {10.3389/frsip.2023.1193523}
+}</pre>
+              </div>
+            </div>
+          </article>
+
+<article class="pub-card hidden" data-tags="vqa"
+            data-fig1="images/papers/gamival_visual_hd.webp?v=3"
+            data-fig2="images/papers/gamival_arch_hd.webp?v=3"
+            data-cap1="Qualitative quality prediction accuracy of GAMIVAL compared against subjective MOS and RAPIQUE on mobile cloud gaming streams."
+            data-cap2="GAMIVAL spatial-temporal NSS + neural noise-sensitized CNN architecture and SROCC vs. FLOPs Pareto frontier.">
+            <div class="pub-figure" tabindex="0" role="button" aria-label="Zoom figures for GAMIVAL">
+              <img src="images/papers/gamival_visual_hd.webp?v=3" alt="GAMIVAL visual quality predictions on mobile games" class="fig-default">
+              <img src="images/papers/gamival_arch_hd.webp?v=3" alt="GAMIVAL architecture and FLOPs efficiency plot" class="fig-hover">
+              <span class="fig-hint">⇄ Architecture · Click to zoom</span>
+            </div>
+            <div class="pub-content">
+              <div class="pub-meta-row">
+                <span class="venue-badge">IEEE SPL 2023</span>
+                <span class="topic-label">Fast Cloud Gaming NR-VQA</span>
+              </div>
+              <h3 class="pub-title">
+                <a href="https://ieeexplore.ieee.org/abstract/document/10065464" target="_blank" rel="noopener">GAMIVAL: Video Quality Prediction on Mobile Cloud Gaming Content</a>
+              </h3>
+              <p class="pub-authors">
+                Yu-Chih Chen, <strong>Avinab Saha</strong>, Chase Davis, Bo Qiu, Xiaoming Wang, Rahul Gowda, Ioannis Katsavounidis, Alan C. Bovik
+              </p>
+              <p class="pub-venue-full">IEEE Signal Processing Letters (SPL), Vol. 30, pp. 324–328, 2023</p>
+              <p class="pub-summary">
+                Combines neural noise-sensitized spatial-temporal natural video statistics with lightweight CNN features to achieve top SROCC accuracy on synthetic gaming graphics at a fraction of deep VQA FLOPs.
+              </p>
+              <div class="pub-actions">
+                <a href="https://ieeexplore.ieee.org/abstract/document/10065464" target="_blank" rel="noopener" class="pub-link">Paper</a>
+                <a href="https://arxiv.org/abs/2305.02422" target="_blank" rel="noopener" class="pub-link">arXiv</a>
+                <a href="https://github.com/utlive/GAMIVAL" target="_blank" rel="noopener" class="pub-link">Code</a>
+                <button type="button" class="pub-link bib-toggle">BibTeX</button>
+              </div>
+              <div class="bibtex-drawer">
+                <button type="button" class="copy-bib-btn">Copy</button>
+                <pre>@article{chen2023gamival,
+  author  = {Chen, Yu-Chih and Saha, Avinab and Davis, Chase and Qiu, Bo and Wang, Xiaoming and Gowda, Rahul and Katsavounidis, Ioannis and Bovik, Alan C.},
+  title   = {GAMIVAL: Video Quality Prediction on Mobile Cloud Gaming Content},
+  journal = {IEEE Signal Processing Letters},
+  volume  = {30},
+  pages   = {324--328},
+  year    = {2023},
+  doi     = {10.1109/LSP.2023.3255011}
+}</pre>
+              </div>
+            </div>
+          </article>
+
+<article class="pub-card hidden" data-tags="efficient"
+            data-fig1="images/papers/icip20_arch_hd.webp?v=3"
+            data-fig2="images/papers/icip20_tucker_hd.webp?v=3"
+            data-cap1="Knowledge Distillation teacher-student fine-tuning pipeline for VBMF-rank Tucker-decomposed convolutional networks."
+            data-cap2="Factorization of a full 4D convolution kernel into lightweight core and factor tensors via Tucker-2 decomposition.">
+            <div class="pub-figure" tabindex="0" role="button" aria-label="Zoom figures for Tucker Decomposed CNNs">
+              <img src="images/papers/icip20_arch_hd.webp?v=3" alt="Knowledge distillation pipeline for Tucker decomposed CNNs" class="fig-default">
+              <img src="images/papers/icip20_tucker_hd.webp?v=3" alt="Tucker-2 convolution tensor decomposition" class="fig-hover">
+              <span class="fig-hint">⇄ Tensor Factorization · Click to zoom</span>
+            </div>
+            <div class="pub-content">
+              <div class="pub-meta-row">
+                <span class="venue-badge">IEEE ICIP 2020</span>
+                <span class="topic-label">Model Compression &amp; Robustness</span>
+              </div>
+              <h3 class="pub-title">
+                <a href="https://ieeexplore.ieee.org/abstract/document/9190672" target="_blank" rel="noopener">Knowledge Distillation Inspired Fine-Tuning of Tucker Decomposed CNNs and Adversarial Robustness Analysis</a>
+              </h3>
+              <p class="pub-authors">
+                Ranajoy Sadhukhan, <strong>Avinab Saha</strong>, Jayanta Mukhopadhyay, Amit Patra
+              </p>
+              <p class="pub-venue-full">IEEE International Conference on Image Processing (ICIP), 2020</p>
+              <p class="pub-summary">
+                Recovers accuracy and improves adversarial robustness of Tucker-2 compressed CNNs by distilling dark knowledge and intermediate feature maps from the uncompressed teacher network.
+              </p>
+              <div class="pub-actions">
+                <a href="https://ieeexplore.ieee.org/abstract/document/9190672" target="_blank" rel="noopener" class="pub-link">Paper</a>
+                <a href="https://github.com/avinabsaha/KDTensorDecomp" target="_blank" rel="noopener" class="pub-link">Code</a>
+                <button type="button" class="pub-link bib-toggle">BibTeX</button>
+              </div>
+              <div class="bibtex-drawer">
+                <button type="button" class="copy-bib-btn">Copy</button>
+                <pre>@inproceedings{sadhukhan2020kd,
+  author    = {Sadhukhan, Ranajoy and Saha, Avinab and Mukhopadhyay, Jayanta and Patra, Amit},
+  title     = {Knowledge Distillation Inspired Fine-tuning of Tucker Decomposed CNNs and Adversarial Robustness Analysis},
+  booktitle = {IEEE International Conference on Image Processing (ICIP)},
+  pages     = {1876--1880},
+  year      = {2020}
+}</pre>
+              </div>
+            </div>
+          </article>
+
+<article class="pub-card" data-tags="efficient selected"
+            data-fig1="images/papers/icip19_arch_hd.webp?v=3"
+            data-fig2="images/papers/icip19_plot_hd.webp?v=3"
+            data-cap1="Fitness-Based Layer Rank Selection (FLRS) iterative framework for accelerating deep CNNs via CANDECOMP/PARAFAC (CP) decompositions."
+            data-cap2="Accuracy recovery trajectories of CP-accelerated VGG-16 across SVHN, CIFAR-10, and Caltech-101.">
+            <div class="pub-figure" tabindex="0" role="button" aria-label="Zoom figures for CP Decomposed CNNs">
+              <img src="images/papers/icip19_arch_hd.webp?v=3" alt="Fitness-based layer rank selection diagram" class="fig-default">
+              <img src="images/papers/icip19_plot_hd.webp?v=3" alt="Approximated VGG-16 convergence curves" class="fig-hover">
+              <span class="fig-hint">⇄ Convergence · Click to zoom</span>
+            </div>
+            <div class="pub-content">
+              <div class="pub-meta-row">
+                <span class="venue-badge">IEEE ICIP 2019</span>
+                <span class="topic-label">Tensor Decomposition &amp; CNN Acceleration</span>
+              </div>
+              <h3 class="pub-title">
+                <a href="https://ieeexplore.ieee.org/abstract/document/8803547" target="_blank" rel="noopener">Fitness Based Layer Rank Selection Algorithm for Accelerating CNNs by CANDECOMP/PARAFAC (CP) Decompositions</a>
+              </h3>
+              <p class="pub-authors">
+                <strong>Avinab Saha</strong>, K Sai Ram, Jayanta Mukhopadhyay, Partha Pratim Das, Amit Patra
+              </p>
+              <p class="pub-venue-full">IEEE International Conference on Image Processing (ICIP), 2019</p>
+              <p class="pub-summary">
+                Automated fitness-guided rank search across convolutional layers to maximize FLOP reduction under CANDECOMP/PARAFAC tensor factorization with minimal accuracy drop.
+              </p>
+              <div class="pub-actions">
+                <a href="https://ieeexplore.ieee.org/abstract/document/8803547" target="_blank" rel="noopener" class="pub-link">Paper</a>
+                <button type="button" class="pub-link bib-toggle">BibTeX</button>
+              </div>
+              <div class="bibtex-drawer">
+                <button type="button" class="copy-bib-btn">Copy</button>
+                <pre>@inproceedings{saha2019fitness,
+  author    = {Saha, Avinab and Ram, K Sai and Mukhopadhyay, Jayanta and Das, Partha Pratim and Patra, Amit},
+  title     = {Fitness Based Layer Rank Selection Algorithm for Accelerating CNNs by CANDECOMP/PARAFAC (CP) Decompositions},
+  booktitle = {IEEE International Conference on Image Processing (ICIP)},
+  pages     = {1605--1609},
+  year      = {2019}
+}</pre>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Talks & Academic Service -->
+      <section class="section-block" id="talks">
+        <div class="section-head">
+          <h2 class="section-h2">Talks &amp; Service</h2>
+        </div>
+        <div class="service-grid">
+          <div>
+            <h3 class="sub-heading">Invited Talks &amp; Demos</h3>
+            <div class="service-list">
+              <div class="service-row">
+                <span class="service-tag">Talk</span>
+                <div class="service-body">
+                  <strong>SIGGRAPH '25 Paper: FaceExpressions-70k</strong> — Video Quality Experts Group (<a href="https://vqeg.org/vqeg-home/" target="_blank" rel="noopener">VQEG</a>) Spring Meeting, May 2025 · <a href="https://youtu.be/074-TLwTMc8?t=48" target="_blank" rel="noopener">Watch Video</a>
+                </div>
+              </div>
+              <div class="service-row">
+                <span class="service-tag">Lecture</span>
+                <div class="service-body">
+                  <strong>Guest Lecturer, ECE 371Q: Digital Image Processing</strong> — The University of Texas at Austin, Fall 2023
+                </div>
+              </div>
+              <div class="service-row">
+                <span class="service-tag">Talk</span>
+                <div class="service-body">
+                  <strong>Video Quality Assessment of Mobile Cloud Gaming Videos</strong> — <a href="https://vqeg.org/vqeg-home/" target="_blank" rel="noopener">VQEG</a> Spring Meeting, June 2023 · <a href="https://drive.google.com/file/d/1JyLvTekif-q8R8f_90VoHcSPdLPzHH9M/view" target="_blank" rel="noopener">Slides</a>
+                </div>
+              </div>
+              <div class="service-row">
+                <span class="service-tag">Demo</span>
+                <div class="service-body">
+                  <strong>3D Human Avatars in Virtual Reality</strong> — <a href="http://6g-ut.org" target="_blank" rel="noopener">6G@UT Forum</a>, UT Austin, March 2023 · <a href="https://thedailytexan.com/2023/03/30/cockrell-school-of-engineering-hosts-6gut-forum/" target="_blank" rel="noopener">Media Coverage</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="sub-heading">Academic Service &amp; Leadership</h3>
+            <div class="service-list">
+              <div class="service-row">
+                <span class="service-tag">Organizer</span>
+                <div class="service-body">
+                  Co-organized the <a href="https://xai4cv-workshop.github.io/xai4cv2026/" target="_blank" rel="noopener">5th Explainable AI for Computer Vision (XAI4CV) Workshop</a> at <a href="https://cvpr.thecvf.com/Conferences/2026" target="_blank" rel="noopener">CVPR 2026</a> (June 2026)
+                </div>
+              </div>
+              <div class="service-row">
+                <span class="service-tag">Organizer</span>
+                <div class="service-body">
+                  Co-organized the <a href="https://xai4cv.github.io/workshop_cvpr25" target="_blank" rel="noopener">4th Explainable AI for Computer Vision (XAI4CV) Workshop</a> at <a href="https://cvpr.thecvf.com/Conferences/2025" target="_blank" rel="noopener">CVPR 2025</a> (June 2025)
+                </div>
+              </div>
+              <div class="service-row">
+                <span class="service-tag">Leadership</span>
+                <div class="service-body">
+                  <strong>Assistant Director</strong>, <a href="https://live.ece.utexas.edu/" target="_blank" rel="noopener">Laboratory for Image and Video Engineering (LIVE)</a>, UT Austin (Sept 2023 – April 2025)
+                </div>
+              </div>
+              <div class="service-row">
+                <span class="service-tag">Reviewer</span>
+                <div class="service-body">
+                  Peer Reviewer for <a href="https://cvpr.thecvf.com/" target="_blank" rel="noopener">CVPR</a>, <a href="https://iclr.cc/" target="_blank" rel="noopener">ICLR</a>, <a href="https://neurips.cc/" target="_blank" rel="noopener">NeurIPS</a>, <a href="https://icml.cc/" target="_blank" rel="noopener">ICML</a>, <a href="https://www.computer.org/csdl/journal/tp" target="_blank" rel="noopener">IEEE TPAMI</a>, and IEEE TIP
+                </div>
+              </div>
+              <div class="service-row">
+                <span class="service-tag">Mentorship</span>
+                <div class="service-body">
+                  <strong>Graduate Student Peer Mentor</strong>, <a href="https://www.ece.utexas.edu/" target="_blank" rel="noopener">ECE, UT Austin</a> (Sept 2021 – Dec 2022)
+                </div>
+              </div>
+              <div class="service-row">
+                <span class="service-tag">Community</span>
+                <div class="service-body">
+                  <strong>Workplace Happiness Task Force</strong>, <a href="https://research.samsung.com/" target="_blank" rel="noopener">Samsung Research</a> (2020–2021) · <strong>Undergraduate Council Member</strong>, <a href="https://www.iitkgp.ac.in/" target="_blank" rel="noopener">IIT Kharagpur</a> (2018–2019)
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Full-Resolution Figure Lightbox Modal -->
+  <div class="lightbox-backdrop" id="figure-lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-modal">
+      <div class="lightbox-header">
+        <h3 class="lightbox-title" id="lightbox-title">Paper Figure</h3>
+        <div class="lightbox-controls">
+          <button type="button" class="lb-tab active" id="lb-tab-1">Figure 1 (Overview)</button>
+          <button type="button" class="lb-tab" id="lb-tab-2">Figure 2 (Details)</button>
+          <button type="button" class="lb-close" id="lb-close-btn" aria-label="Close figure viewer">×</button>
+        </div>
+      </div>
+      <div class="lightbox-stage">
+        <img src="" alt="High-resolution paper figure" id="lightbox-img">
+      </div>
+      <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div>© Avinab Saha · Mountain View, California</div>
+    <div class="footer-right">
+      <span>Originally adapted from <a href="https://jonbarron.info/" target="_blank" rel="noopener">Jon Barron</a></span>
+      <a href="#top" class="footer-top-link">↑ Top</a>
+    </div>
+  </footer>
+
+  <!-- Interactive Logic -->
+  <script>
+    (function() {
+      // 1. Theme Toggle
+      var themeBtn = document.getElementById('theme-toggle-btn');
+      themeBtn.addEventListener('click', function() {
+        var html = document.documentElement;
+        var next = html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        html.setAttribute('data-theme', next);
+        try { localStorage.setItem('avinab-theme', next); } catch (e) {}
+      });
+
+      // 2. Live Scrollspy for Left Rail Navigation
+      var navMap = [
+        { id: 'about', el: document.getElementById('nav-about') },
+        { id: 'experience', el: document.getElementById('nav-experience') },
+        { id: 'publications', el: document.getElementById('nav-publications') },
+        { id: 'talks', el: document.getElementById('nav-talks') }
+      ];
+      function syncScrollSpy() {
+        var activeId = 'about';
+        for (var i = 0; i < navMap.length; i++) {
+          var sec = document.getElementById(navMap[i].id);
+          if (sec && sec.getBoundingClientRect().top <= 160) {
+            activeId = navMap[i].id;
+          }
+        }
+        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 28) {
+          activeId = 'talks';
+        }
+        for (var j = 0; j < navMap.length; j++) {
+          if (navMap[j].el) {
+            navMap[j].el.classList.toggle('active', navMap[j].id === activeId);
+          }
+        }
+      }
+      window.addEventListener('scroll', syncScrollSpy, { passive: true });
+      window.addEventListener('resize', syncScrollSpy, { passive: true });
+      syncScrollSpy();
+
+      // 3. Earlier News Expander
+      var newsBtn = document.getElementById('toggle-news-btn');
+      var newsFeed = document.getElementById('news-feed');
+      newsBtn.addEventListener('click', function() {
+        var expanded = newsFeed.classList.toggle('expanded');
+        newsBtn.setAttribute('aria-expanded', String(expanded));
+        newsBtn.textContent = expanded ? 'Hide earlier milestones ↑' : 'Show earlier milestones (2023–2024) ↓';
+      });
+
+      // 4. Publication Topic Filtering
+      var filterBtns = document.querySelectorAll('.filter-btn');
+      var pubCards = document.querySelectorAll('.pub-card');
+      var pubHeading = document.getElementById('pub-heading');
+      filterBtns.forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          var filter = btn.getAttribute('data-filter');
+          filterBtns.forEach(function(b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          if (pubHeading) {
+            pubHeading.textContent = filter === 'selected' ? 'Selected Publications' : (filter === 'all' ? 'All Publications' : 'Publications');
+          }
+          pubCards.forEach(function(card) {
+            var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+            card.classList.toggle('hidden', !(filter === 'all' || tags.indexOf(filter) !== -1));
+          });
+        });
+      });
+
+      // 5. BibTeX Drawers & One-Click Copy
+      document.querySelectorAll('.bib-toggle').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          btn.closest('.pub-content').querySelector('.bibtex-drawer').classList.toggle('open');
+        });
+      });
+      document.querySelectorAll('.copy-bib-btn').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          var code = btn.parentElement.querySelector('pre').textContent;
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(code).then(function() {
+              btn.textContent = 'Copied!';
+              setTimeout(function() { btn.textContent = 'Copy'; }, 1600);
+            });
+          }
+        });
+      });
+
+      // 6. Real X Posts Carousel (stays hidden while X_POST_URLS is empty)
+      var X_POST_URLS = [];
+      (function initXCarousel() {
+        var section = document.getElementById('updates');
+        var track = document.getElementById('x-carousel-track');
+        var prevBtn = document.getElementById('x-prev-btn');
+        var nextBtn = document.getElementById('x-next-btn');
+        var dotsWrap = document.getElementById('x-carousel-dots');
+        if (!section || !track || !X_POST_URLS.length) return;
+        var dark = document.documentElement.getAttribute('data-theme') === 'dark';
+        X_POST_URLS.forEach(function(url) {
+          var slide = document.createElement('div');
+          slide.className = 'x-slide';
+          var bq = document.createElement('blockquote');
+          bq.className = 'twitter-tweet';
+          bq.setAttribute('data-dnt', 'true');
+          bq.setAttribute('data-conversation', 'none');
+          if (dark) bq.setAttribute('data-theme', 'dark');
+          var link = document.createElement('a');
+          link.href = url.replace('://twitter.com/', '://x.com/');
+          link.textContent = 'View post on X';
+          bq.appendChild(link);
+          slide.appendChild(bq);
+          track.appendChild(slide);
+        });
+        section.hidden = false;
+        var w = document.createElement('script');
+        w.src = 'https://platform.twitter.com/widgets.js';
+        w.async = true;
+        w.charset = 'utf-8';
+        document.body.appendChild(w);
+        var slides = Array.prototype.slice.call(track.querySelectorAll('.x-slide'));
+        function step() {
+          var gap = parseFloat(getComputedStyle(track).columnGap) || 0;
+          return slides[0].offsetWidth + gap;
+        }
+        function maxScroll() { return track.scrollWidth - track.clientWidth; }
+        function perView() { return Math.max(1, Math.round(track.clientWidth / step())); }
+        function pageCount() { return Math.max(1, slides.length - perView() + 1); }
+        function buildDots() {
+          dotsWrap.innerHTML = '';
+          var n = pageCount();
+          for (var i = 0; i < n; i++) {
+            var d = document.createElement('button');
+            d.type = 'button';
+            d.className = 'x-dot';
+            d.setAttribute('aria-label', 'Go to post ' + (i + 1));
+            (function(idx) {
+              d.addEventListener('click', function() {
+                track.scrollTo({ left: Math.min(idx * step(), maxScroll()), behavior: 'smooth' });
+              });
+            })(i);
+            dotsWrap.appendChild(d);
+          }
+          var multi = n > 1;
+          dotsWrap.style.display = multi ? '' : 'none';
+          prevBtn.parentElement.style.display = multi ? '' : 'none';
+        }
+        function update() {
+          var x = track.scrollLeft, max = maxScroll();
+          prevBtn.disabled = x <= 2;
+          nextBtn.disabled = x >= max - 2;
+          var idx = x >= max - 2 ? pageCount() - 1 : Math.round(x / step());
+          var dots = dotsWrap.querySelectorAll('.x-dot');
+          for (var i = 0; i < dots.length; i++) dots[i].classList.toggle('active', i === idx);
+        }
+        prevBtn.addEventListener('click', function() { track.scrollBy({ left: -step(), behavior: 'smooth' }); });
+        nextBtn.addEventListener('click', function() { track.scrollBy({ left: step(), behavior: 'smooth' }); });
+        var ticking = false;
+        track.addEventListener('scroll', function() {
+          if (ticking) return;
+          ticking = true;
+          requestAnimationFrame(function() { update(); ticking = false; });
+        }, { passive: true });
+        buildDots();
+        update();
+      })();
+
+      // 7. Full-Resolution Figure Lightbox
+      var lb = document.getElementById('figure-lightbox');
+      var lbImg = document.getElementById('lightbox-img');
+      var lbTitle = document.getElementById('lightbox-title');
+      var lbCap = document.getElementById('lightbox-caption');
+      var tab1 = document.getElementById('lb-tab-1');
+      var tab2 = document.getElementById('lb-tab-2');
+      var closeBtn = document.getElementById('lb-close-btn');
+      var activeState = null;
+
+      function setLightboxTab(idx) {
+        if (!activeState) return;
+        if (idx === 1) {
+          lbImg.src = activeState.fig1;
+          lbImg.alt = activeState.title + ' — Figure 1 (Overview)';
+          lbCap.textContent = activeState.cap1;
+          tab1.classList.add('active');
+          tab2.classList.remove('active');
+        } else {
+          lbImg.src = activeState.fig2;
+          lbImg.alt = activeState.title + ' — Figure 2 (Details)';
+          lbCap.textContent = activeState.cap2;
+          tab2.classList.add('active');
+          tab1.classList.remove('active');
+        }
+      }
+
+      function openLightbox(card) {
+        activeState = {
+          title: card.querySelector('.pub-title').textContent.trim(),
+          fig1: card.getAttribute('data-fig1'),
+          fig2: card.getAttribute('data-fig2'),
+          cap1: card.getAttribute('data-cap1'),
+          cap2: card.getAttribute('data-cap2')
+        };
+        var preload = new Image();
+        preload.src = activeState.fig2;
+        lbTitle.textContent = activeState.title;
+        setLightboxTab(1);
+        lb.classList.add('open');
+      }
+
+      function closeLightbox() {
+        lb.classList.remove('open');
+        activeState = null;
+      }
+
+      document.querySelectorAll('.pub-figure').forEach(function(fig) {
+        fig.addEventListener('click', function() {
+          openLightbox(fig.closest('.pub-card'));
+        });
+        fig.addEventListener('keydown', function(e) {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openLightbox(fig.closest('.pub-card'));
+          }
+        });
+      });
+
+      tab1.addEventListener('click', function() { setLightboxTab(1); });
+      tab2.addEventListener('click', function() { setLightboxTab(2); });
+      closeBtn.addEventListener('click', closeLightbox);
+      lb.addEventListener('click', function(e) {
+        if (e.target === lb) closeLightbox();
+      });
+      document.addEventListener('keydown', function(e) {
+        if (!lb.classList.contains('open')) return;
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowLeft') setLightboxTab(1);
+        if (e.key === 'ArrowRight') setLightboxTab(2);
+      });
+    })();
+  </script>
 </body>
-
 </html>
